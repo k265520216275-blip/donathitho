@@ -48,3 +48,5 @@ Gói chưa ký không cài được khi có tệp `.exe`. Cách thử:
 4. Store listings (vi-VN): dán lại nội dung `store/MO-TA-STORE.md` (đã có đoạn về việc dùng AI và mục "Có gì mới"). Chọn tên hiển thị `donathitho` cho trang Store.
 5. Nếu được hỏi về nội dung AI tạo sinh trực tiếp (mục 11.16): trả lời Không.
 6. Sau khi bản mới lên Store, có thể xoá tên `donalingo` khỏi danh sách tên đã giữ chỗ.
+
+Đã làm (20/12/2026): bản nộp 1 (1.3.0, tên donalingo) đã lên Store từ 17/12. Giữ chỗ tên `donathitho`, tạo bản nộp 2 với gói `donathitho-1.4.0-store.appx` (v1.4.0.0), đổi tên trang Store sang donathitho, thay mô tả (thêm đoạn về việc dùng AI) và mục "Có gì mới", rồi gửi duyệt. Gói 165 MB phải tải lên bằng tay vì công cụ tải tệp của trình duyệt tự động chỉ nhận dưới 10 MB.

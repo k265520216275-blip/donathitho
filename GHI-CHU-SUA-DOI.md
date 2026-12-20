@@ -71,7 +71,7 @@ Thư mục `web-tai-khoan` là bản chính, đang phát triển tiếp: bản w
 ### Giao diện
 - **Không dùng bảng màu, logo, linh vật hay tên gọi của ứng dụng khác** (đặc biệt Duolingo). Bảng màu riêng nằm ở đầu `styles.css`; logo là ô vuông xanh chanh `#d8ee2e` có chữ "d" đen mực `#121214`, giống biểu tượng phần mềm `build/icon.png`.
 - Khung giao diện yên tĩnh: dùng các biến màu trong `styles.css` (`--text`, `--muted`, `--line`, `--card`, `--soft`, `--green`, `--blue`…); chữ màu dùng `--green-t`, `--blue-t`, `--red-t`.
-- Phong cách Bento sửa trong `theme-bento.css`, không sửa `styles.css` để đổi Bento. `styles.css` là giao diện "Donalingo gốc". Không thêm gradient nhiều màu, không quầng sáng màu, không chữ gradient.
+- Phong cách Bento sửa trong `theme-bento.css`, không sửa `styles.css` để đổi Bento. `styles.css` là giao diện "Donathitho gốc". Không thêm gradient nhiều màu, không quầng sáng màu, không chữ gradient.
 - Màu sắc phong phú chỉ dành cho "điểm nhấn": mô hình 3D và nội dung bài.
 - Icon: bộ lucide nét 1.75, cỡ 18px, qua hàm `ic()` hoặc thuộc tính `data-ic`.
 - Chữ đậm tối đa 700 cho tiêu đề, 600 cho nhãn. Không viết hoa toàn bộ, không giãn chữ.
@@ -210,7 +210,7 @@ Thư mục `web-tai-khoan` là bản chính, đang phát triển tiếp: bản w
 - `UNITS`, `LESSONS` chỉ chứa chương và bài của môn đang chọn (`useSubject`). `ALL_UNITS`, `ALL_LESSONS`, `QUESTIONS` chứa mọi môn. Ôn tập, kiểm tra, lịch sử điểm, sổ tay, số bài đã học tính theo môn. XP, chuỗi ngày, mục tiêu ngày tính chung. Môn đang chọn lưu ở `S.settings.subject`.
 - **Màn hình chọn môn** `#mon`: mở đầu tiên khi vào web (hash rỗng) và ngay sau khi đăng nhập. Màn hình này ẩn thanh menu, khung bên phải. Trong lúc học, thanh "môn · Đổi môn" phía trên dẫn về `#mon`. Mục Mô hình 3D chỉ hiện ở môn `tdmt`.
 - **Font toán cho Giải tích:** class `subj-gt1` trên `body`, biến CSS `--math` (Cambria Math, STIX Two Math, Latin Modern Math, serif) áp dụng cho công thức, nội dung thẻ, câu hỏi, đáp án.
-- **Dòng chủ quyền:** "© 2026 donalingo · Phát triển bởi Thomas Doan cho mục đích học tập và nghiên cứu". Ở trang đăng nhập nằm cuối trang. Trong web nằm cuối thanh menu trái; khi menu thu gọn (≤ 1100px) và ở màn hình chọn môn thì hiện ở cuối nội dung.
+- **Dòng chủ quyền:** "© 2026 donathitho · Phát triển bởi Thomas Doan cho mục đích học tập và nghiên cứu". Ở trang đăng nhập nằm cuối trang. Trong web nằm cuối thanh menu trái; khi menu thu gọn (≤ 1100px) và ở màn hình chọn môn thì hiện ở cuối nội dung.
 - Nội dung 3 môn mới do Claude tự soạn theo khung chương trình (không có tài liệu gốc trong thư mục), cần đối chiếu giáo trình. Các điểm nên kiểm tra lại: danh sách giải pháp thích ứng CMCN 4.0 (k6l4); thứ bậc văn bản QPPL theo Luật 2025 (p2l6); hệ thống tòa án sau 1/7/2025; các tội bỏ tử hình theo BLHS sửa đổi 2025; hình thức kỷ luật công chức theo luật 2025; quy ước tên lồi/lõm (g2l7).
 
 ### Đợt 11: môn Đại số tuyến tính, KaTeX
@@ -282,3 +282,13 @@ Thư mục `web-tai-khoan` là bản chính, đang phát triển tiếp: bản w
 - `capacitor.config.json`: appId `com.thomasdoan.donalingo`, webDir `mobile/www`. Gói Capacitor 7 chỉ cài trong lúc dựng (`--no-save`), `package.json` không đổi; `android/`, `assets/`, `mobile/www/` nằm trong `.gitignore`.
 - APK là bản ký debug: mỗi lần dựng có khoá khác, nên cài bản mới phải gỡ bản cũ (mất tiến độ). Muốn cập nhật đè thì cần khoá ký cố định đặt trong GitHub Secrets.
 - Sửa `public/` xong thì dựng lại APK; kiểm tra nhanh trên máy bằng `node mobile/build.js` rồi mở `mobile/www` qua một máy chủ tệp tĩnh ở cỡ màn hình điện thoại.
+
+### Đợt 22: đổi tên thành donathitho, công bố việc dùng AI (v1.4.0)
+- Tên "donalingo" gần tên một ứng dụng học ngoại ngữ nổi tiếng: đổi tên hiển thị thành **donathitho** ở giao diện, bộ cài, APK, tài liệu, mô tả Store. Bỏ mọi câu "lấy cảm hứng từ…/không liên kết với…" vì chính câu đó nhắc tên nhãn hiệu.
+- Giữ mã nội bộ để cập nhật đè: `appId` `vn.donalingo.app`, mã gói Store `ThomasDoan.donalingo`, `applicationId`, cầu nối `donalingoDesktop`, khoá `donalingo-style`, biến `DONALINGO_*`. `desktop/main.js` ghim `userData` về `%APPDATA%\donalingo` (vì `productName` đổi thì Electron đổi thư mục) nên giữ được config.json, nơi lưu tiến độ đã chọn và localStorage. Chọn nơi lưu mới tạo thư mục `donathitho-data`, vẫn nhận thư mục cũ `donalingo-data`.
+- APK đổi appId thành `com.thomasdoan.donathitho` (bản Android mới, chưa ai cài bản cũ ngoài máy thử).
+- `SU-DUNG-AI.md`: ứng dụng không chạy AI, phần nào làm với Claude, trách nhiệm, báo lỗi, căn cứ (Luật Trí tuệ nhân tạo 134/2025/QH15 Điều 11, Nghị định 142/2026/NĐ-CP, chính sách Microsoft Store 10.1 và 11.16). Theo tra cứu, ứng dụng không chạy AI và phát hành miễn phí thì chưa bắt buộc công bố; viết để minh bạch. Dòng ghi chú ở màn hình chọn môn và trang đăng nhập dẫn tới trang này. README, chính sách quyền riêng tư, mô tả Store đã thêm phần AI.
+- Partner Center: phải giữ chỗ tên "donathitho" (Product management → Manage app names) trước khi nộp gói 1.4.0, vì `appx.displayName` phải trùng tên đã giữ chỗ. Câu hỏi "live generative AI" trả lời Không.
+- Đổi tên kho GitHub thành `donathitho` (GitHub tự chuyển hướng địa chỉ cũ, bản 1.3.0 vẫn tìm được bản cập nhật).
+- Đã thử: đăng ký và đăng nhập, học trọn một bài (trắc nghiệm, đúng/sai, ghép cặp, sắp xếp), lưu tiến độ, các trang Ôn tập, Kiểm tra, Sổ tay, Mô hình 3D, Quản trị, phong cách gốc ở chế độ sáng; phần mềm Electron mở đúng thư mục tiến độ cũ sau khi đổi tên.
+- Lưu ý khi thử phần mềm: Electron trên Windows không đọc biến `APPDATA`, đặt biến này không tách được dữ liệu thử khỏi dữ liệu thật.

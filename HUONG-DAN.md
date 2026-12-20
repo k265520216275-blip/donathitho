@@ -1,6 +1,6 @@
-# donalingo – bản có tài khoản
+# donathitho – bản có tài khoản
 
-> Sản phẩm thử nghiệm thiết kế và nghiên cứu, lấy cảm hứng từ Duolingo, phục vụ tiến trình học tập cá nhân. Không liên kết với Duolingo.
+> Sản phẩm thử nghiệm thiết kế và nghiên cứu, phục vụ tiến trình học tập cá nhân.
 
 Bản này giống hệt web học trong thư mục `web` (5 môn học, bài học, ôn tập, kiểm tra, sổ tay, 39 mô hình 3D) nhưng có thêm **đăng nhập**, **đăng ký** và **trang quản trị** để duyệt thành viên. Mỗi tài khoản có tiến độ học riêng.
 
@@ -45,7 +45,7 @@ Lưu ý:
 
 ## Mã nguồn trên GitHub
 
-Mã nguồn được lưu ở repo **riêng tư** `k265520216275-blip/donalingo`. Thư mục `data/` không được đưa lên. Sau khi sửa mã, đẩy lên bằng `git add -A`, `git commit -m "..."`, `git push` trong thư mục này.
+Mã nguồn được lưu ở repo **riêng tư** `k265520216275-blip/donathitho`. Thư mục `data/` không được đưa lên. Sau khi sửa mã, đẩy lên bằng `git add -A`, `git commit -m "..."`, `git push` trong thư mục này.
 
 ## Tài khoản
 

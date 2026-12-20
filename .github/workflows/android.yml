@@ -1,4 +1,4 @@
-# Dựng tệp APK donalingo cho Android trên máy chủ GitHub (không cần Java hay Android SDK trên máy mình).
+# Dựng tệp APK donathitho cho Android trên máy chủ GitHub (không cần Java hay Android SDK trên máy mình).
 # Chạy tay ở tab Actions → "Dựng APK Android" → Run workflow, rồi tải APK ở mục Artifacts.
 # Khi đẩy thẻ vX.Y.Z, APK cũng được gắn vào bản phát hành trên GitHub Releases.
 name: Dựng APK Android
@@ -51,15 +51,15 @@ jobs:
         run: ./gradlew assembleDebug --no-daemon
 
       - name: Đặt tên tệp
-        run: cp android/app/build/outputs/apk/debug/app-debug.apk "donalingo-${VER}.apk"
+        run: cp android/app/build/outputs/apk/debug/app-debug.apk "donathitho-${VER}.apk"
 
       - uses: actions/upload-artifact@v4
         with:
-          name: donalingo-android
-          path: donalingo-*.apk
+          name: donathitho-android
+          path: donathitho-*.apk
 
       - name: Gắn vào bản phát hành
         if: startsWith(github.ref, 'refs/tags/v')
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: gh release upload "${GITHUB_REF_NAME}" donalingo-*.apk --clobber || echo "Chưa có bản phát hành ${GITHUB_REF_NAME}"
+        run: gh release upload "${GITHUB_REF_NAME}" donathitho-*.apk --clobber || echo "Chưa có bản phát hành ${GITHUB_REF_NAME}"

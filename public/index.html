@@ -7,10 +7,10 @@
   <script>
     try { document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem('color-scheme') ?? 'light dark'; } catch (e) {}
   </script>
-  <title>donalingo – Học lý thuyết theo từng bài nhỏ</title>
+  <title>donathitho – Học lý thuyết theo từng bài nhỏ</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='9' fill='%23d8ee2e'/><path d='M20 7v18M20 16.5a5.5 5.5 0 1 1-5.5-5.5c2.4 0 4.6 1.6 5.5 3.6' fill='none' stroke='%23121214' stroke-width='3.4' stroke-linecap='round'/></svg>">
   <link rel="stylesheet" href="vendor/katex/katex.min.css">
-  <link rel="stylesheet" href="styles.css?v=24">
+  <link rel="stylesheet" href="styles.css?v=25">
   <link id="themeBento" rel="stylesheet" href="theme-bento.css?v=3">
   <script src="theme.js?v=1"></script>
 </head>
@@ -18,7 +18,7 @@
   <div class="app">
     <!-- Thanh điều hướng -->
     <nav class="sidenav" aria-label="Điều hướng chính">
-      <a class="brand" href="#learn" data-nav="learn"><svg class="brand-logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#d8ee2e"/><path d="M20 7v18M20 16.5a5.5 5.5 0 1 1-5.5-5.5c2.4 0 4.6 1.6 5.5 3.6" fill="none" stroke="#121214" stroke-width="3.4" stroke-linecap="round"/></svg><span class="brand-text">donalingo</span></a>
+      <a class="brand" href="#learn" data-nav="learn"><svg class="brand-logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#d8ee2e"/><path d="M20 7v18M20 16.5a5.5 5.5 0 1 1-5.5-5.5c2.4 0 4.6 1.6 5.5 3.6" fill="none" stroke="#121214" stroke-width="3.4" stroke-linecap="round"/></svg><span class="brand-text">donathitho</span></a>
       <ul class="nav-list">
         <li><a href="#learn" data-nav="learn"><span class="nav-ico" data-ic="home"></span><span>Học</span></a></li>
         <li><a href="#review" data-nav="review"><span class="nav-ico" data-ic="repeat"></span><span>Ôn tập</span><span class="nav-badge" id="reviewBadge" hidden></span></a></li>
@@ -28,7 +28,7 @@
         <li id="adminNav" hidden><a href="#admin" data-nav="admin"><span class="nav-ico" data-ic="users"></span><span>Quản trị</span><span class="nav-badge" id="adminBadge" hidden></span></a></li>
         <li><button type="button" class="nav-btn" id="openSettings"><span class="nav-ico" data-ic="sliders"></span><span>Cài đặt</span></button></li>
       </ul>
-      <p class="credit credit-side">© 2026 donalingo · Phát triển bởi <b>Thomas Doan</b> cho mục đích học tập và nghiên cứu</p>
+      <p class="credit credit-side">© 2026 donathitho · Phát triển bởi <b>Thomas Doan</b> cho mục đích học tập và nghiên cứu</p>
     </nav>
 
     <main class="main" id="main" tabindex="-1">
@@ -39,7 +39,7 @@
       </header>
       <div class="subject-bar"><a class="subject-chip" href="#mon" title="Đổi môn học"><span id="subjectIcon" aria-hidden="true"></span><b id="subjectName"></b><span class="subject-change">Đổi môn</span></a></div>
       <div id="view" class="view"></div>
-      <p class="credit credit-main">© 2026 donalingo · Phát triển bởi <b>Thomas Doan</b> cho mục đích học tập và nghiên cứu</p>
+      <p class="credit credit-main">© 2026 donathitho · Phát triển bởi <b>Thomas Doan</b> cho mục đích học tập và nghiên cứu</p>
     </main>
 
     <aside class="sidepanel" aria-label="Tiến độ">
@@ -78,7 +78,7 @@
       <fieldset class="seg">
         <legend>Phong cách</legend>
         <label><input type="radio" name="uistyle" value="bento"> <span>Bento</span></label>
-        <label><input type="radio" name="uistyle" value="classic"> <span>Donalingo gốc</span></label>
+        <label><input type="radio" name="uistyle" value="classic"> <span>Donathitho gốc</span></label>
       </fieldset>
       <label class="switch-row"><input type="checkbox" id="soundToggle"> <span>Âm thanh khi trả lời</span></label>
       <label class="switch-row">Mục tiêu mỗi ngày
@@ -108,8 +108,8 @@
   <!-- Bản cá nhân: hỏi tên ở lần mở đầu -->
   <dialog id="welcomeDialog" aria-labelledby="welcomeTitle" closedby="none">
     <form class="dlg" id="welcomeForm" novalidate>
-      <h1 id="welcomeTitle">Chào mừng đến với donalingo</h1>
-      <p class="muted">Cho donalingo biết tên của bạn nhé. Tên chỉ lưu trên máy này. Bạn có thể bỏ qua và đặt tên sau trong Cài đặt.</p>
+      <h1 id="welcomeTitle">Chào mừng đến với donathitho</h1>
+      <p class="muted">Cho donathitho biết tên của bạn nhé. Tên chỉ lưu trên máy này. Bạn có thể bỏ qua và đặt tên sau trong Cài đặt.</p>
       <label class="auth-field"><span>Tên của bạn</span><input name="name" type="text" maxlength="40" autocomplete="given-name" required autofocus></label>
       <p class="auth-msg" role="alert" hidden></p>
       <div class="dlg-actions">
@@ -181,6 +181,6 @@
   <script src="models3d/meta.js?v=23"></script>
   <script type="importmap">{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }</script>
   <script type="module" src="models3d/index.js?v=27"></script>
-  <script src="app.js?v=22"></script>
+  <script src="app.js?v=23"></script>
 </body>
 </html>

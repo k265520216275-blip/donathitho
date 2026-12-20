@@ -1,19 +1,24 @@
-# Chính sách quyền riêng tư của donalingo
+# Chính sách quyền riêng tư của donathitho
 
-Cập nhật: 15/12/2026
+Cập nhật: 20/12/2026 (đổi tên từ donalingo)
 
-donalingo là phần mềm học tập chạy hoàn toàn trên máy của bạn.
+donathitho là phần mềm học tập chạy hoàn toàn trên máy của bạn.
 
-## Dữ liệu donalingo lưu
+## Dữ liệu donathitho lưu
 
 - Tên hiển thị bạn nhập (có thể bỏ qua) và tiến độ học: bài đã học, câu đã làm, điểm, ghi chú.
 - Tất cả nằm trong thư mục dữ liệu trên máy bạn (mặc định trong thư mục ứng dụng, đổi được trong Cài đặt → Nơi lưu tiến độ).
 
-## Dữ liệu donalingo không thu thập
+## Dữ liệu donathitho không thu thập
 
 - Không có tài khoản trực tuyến, không gửi tiến độ hay thông tin cá nhân lên máy chủ nào.
 - Không có quảng cáo, không có công cụ theo dõi hay phân tích hành vi.
 - Máy chủ bên trong phần mềm chỉ nhận kết nối từ chính máy bạn (127.0.0.1).
+- Không gửi dữ liệu cho dịch vụ trí tuệ nhân tạo (AI) nào; ứng dụng không chứa và không chạy AI. Xem [SU-DUNG-AI.md](SU-DUNG-AI.md).
+
+## Bản Android
+
+Tiến độ và tên người học lưu trong bộ nhớ riêng của ứng dụng trên điện thoại. Gỡ ứng dụng là xoá toàn bộ tiến độ. Bản Android không kết nối mạng, trừ khi bạn bấm vào một liên kết ra ngoài.
 
 ## Kết nối mạng
 
@@ -26,4 +31,4 @@ Xoá thư mục dữ liệu là xoá toàn bộ tiến độ. Gỡ bản Microso
 
 ## Liên hệ
 
-Gửi câu hỏi qua mục Issues của kho mã nguồn: https://github.com/k265520216275-blip/donalingo/issues
+Gửi câu hỏi qua mục Issues của kho mã nguồn: https://github.com/k265520216275-blip/donathitho/issues

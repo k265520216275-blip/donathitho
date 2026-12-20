@@ -1,4 +1,4 @@
-# Phát hành donalingo lên Microsoft Store
+# Phát hành donathitho (tên cũ donalingo) lên Microsoft Store
 
 Bản Store do Microsoft ký, nên Smart App Control và SmartScreen không chặn. Bản GitHub (NSIS, portable) vẫn phát hành song song như cũ.
 
@@ -39,3 +39,12 @@ Gói chưa ký không cài được khi có tệp `.exe`. Cách thử:
 - Không tự cập nhật từ GitHub (`process.windowsStore`); Store tự cập nhật.
 - Thư mục dữ liệu mặc định nằm trong vùng riêng của gói và bị xoá khi gỡ ứng dụng. Chọn thư mục riêng trong Cài đặt → Nơi lưu tiến độ thì dữ liệu được giữ.
 - `makeappx.exe` trong bộ nhớ đệm electron-builder báo lỗi side-by-side trên Windows 11 26H2; `scripts/dong-goi-store.js` chép bộ công cụ sang `%TEMP%\donalingo-kit` để tránh lỗi.
+
+## Đổi tên thành donathitho (bản 1.4.0)
+
+1. Chờ bản nộp 1 (1.3.0) qua kiểm duyệt. Không huỷ bản đang duyệt để nộp lại.
+2. Partner Center → donalingo → **Product management → Manage app names** → giữ chỗ tên `donathitho`.
+3. Trong bản nộp mới: Packages tải lên `dist/donathitho-1.4.0-store.appx` (dựng bằng `npm run dist:store`). `appx.displayName` trong `package.json` đã là `donathitho`; `identityName` vẫn là `ThomasDoan.donalingo` nên đây là bản cập nhật của cùng ứng dụng.
+4. Store listings (vi-VN): dán lại nội dung `store/MO-TA-STORE.md` (đã có đoạn về việc dùng AI và mục "Có gì mới"). Chọn tên hiển thị `donathitho` cho trang Store.
+5. Nếu được hỏi về nội dung AI tạo sinh trực tiếp (mục 11.16): trả lời Không.
+6. Sau khi bản mới lên Store, có thể xoá tên `donalingo` khỏi danh sách tên đã giữ chỗ.

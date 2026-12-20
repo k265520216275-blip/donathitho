@@ -1,4 +1,4 @@
-# Đóng gói donalingo bản phần mềm và đăng lên GitHub Releases.
+# Đóng gói donathitho bản phần mềm và đăng lên GitHub Releases.
 # Chạy khi đẩy một thẻ phiên bản, ví dụ:  git tag v1.1.0  &&  git push origin v1.1.0
 # Cũng chạy tay được ở tab Actions (workflow_dispatch): khi đó chỉ đóng gói, tải tệp ở mục Artifacts.
 name: Đóng gói phần mềm
@@ -38,7 +38,7 @@ jobs:
           CSC_IDENTITY_AUTO_DISCOVERY: false
       - uses: actions/upload-artifact@v4
         with:
-          name: donalingo-${{ matrix.os }}
+          name: donathitho-${{ matrix.os }}
           path: |
             dist/*.exe
             dist/*.dmg

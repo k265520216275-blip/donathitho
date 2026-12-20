@@ -1,8 +1,8 @@
-// donalingo trên Android: không có máy chủ Node, nên trả lời các lệnh /api/* ngay trong ứng dụng
+// donathitho trên Android: không có máy chủ Node, nên trả lời các lệnh /api/* ngay trong ứng dụng
 // giống "bản cá nhân" (DONALINGO_SINGLE=1). Tiến độ và tên người học lưu trong localStorage của ứng dụng.
 (function () {
   var USER = { id: 'ban', username: 'ban', role: 'member', status: 'approved', createdAt: '2026-01-01T00:00:00.000Z' };
-  var PROGRESS = 'donalingo-mobile-progress', PROFILE = 'donalingo-mobile-profile';
+  var PROGRESS = 'donathitho-mobile-progress', PROFILE = 'donathitho-mobile-profile';
   var read = function (k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } };
   var write = function (k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } };
   var profile = function () { return read(PROFILE) || {}; };

@@ -1,4 +1,4 @@
-// Cầu nối an toàn giữa trang donalingo và phần mềm: chỉ mở đúng mấy chức năng về nơi lưu tiến độ.
+// Cầu nối an toàn giữa trang donathitho và phần mềm: chỉ mở đúng mấy chức năng về nơi lưu tiến độ.
 const { contextBridge, ipcRenderer } = require('electron');
 
 contextBridge.exposeInMainWorld('donalingoDesktop', {

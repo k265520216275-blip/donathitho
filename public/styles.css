@@ -1,10 +1,10 @@
-/* ===== donalingo – phong cách vui nhộn, bo tròn, nút 3D ===== */
+/* ===== donathitho – phong cách vui nhộn, bo tròn, nút 3D ===== */
 :root {
   color-scheme: light dark;
   &:has(> head > meta[name="color-scheme"][content="dark"]) { color-scheme: dark; }
   &:has(> head > meta[name="color-scheme"][content="light"]) { color-scheme: light; }
 
-  /* Bảng màu riêng của donalingo: nền giấy ấm, màu nhấn trầm (không dùng bảng màu thương hiệu của ứng dụng khác) */
+  /* Bảng màu riêng của donathitho: nền giấy ấm, màu nhấn trầm (không dùng bảng màu thương hiệu của ứng dụng khác) */
   --bg: light-dark(#fbfaf7, #14161a);
   --card: light-dark(#ffffff, #1b1e23);
   --soft: light-dark(#f3f2ee, #23272d);
@@ -582,6 +582,7 @@ dialog:modal { overscroll-behavior: contain; }
 .pick-note, .auth-note { display: block; border: 0; padding: 0; border-radius: 0; font-size: .8rem; color: var(--muted); }
 .pick-note { margin: 12px auto 0; max-width: 520px; }
 .auth-note { max-width: 420px; margin: 16px auto 0; padding: 0 16px; text-align: center; }
+.pick-note a, .auth-note a { color: var(--blue-t); text-underline-offset: 2px; }
 #subjectIcon { display: grid; place-items: center; color: var(--muted); }
 #subjectIcon .ico { width: 20px; height: 20px; }
 

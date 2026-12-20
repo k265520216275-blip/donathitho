@@ -1,6 +1,6 @@
-# donalingo
+# donathitho
 
-> **Lưu ý:** donalingo chỉ là **sản phẩm thử nghiệm thiết kế và nghiên cứu**, lấy cảm hứng từ cách học của Duolingo và được điều chỉnh cho phù hợp với **tiến trình học tập cá nhân**. Đây không phải sản phẩm thương mại, không liên kết hay được Duolingo bảo trợ. Nội dung bài học soạn lại từ tài liệu học phần để tự ôn tập, xem mục [Nguồn nội dung](#nguồn-nội-dung).
+> **Lưu ý:** donathitho chỉ là **sản phẩm thử nghiệm thiết kế và nghiên cứu**, phục vụ **tiến trình học tập cá nhân**. Đây không phải sản phẩm thương mại. Nội dung bài học soạn lại từ tài liệu học phần để tự ôn tập, xem mục [Nguồn nội dung](#nguồn-nội-dung).
 
 Web học lý thuyết đại học theo bài nhỏ: mỗi chương chia thành nhiều bài nhỏ, học vài thẻ lý thuyết rồi luyện ngay bằng câu hỏi tương tác. Có ôn tập lặp lại ngắt quãng, đề kiểm tra chấm điểm, sổ tay tra cứu, mô hình 3D, cùng hệ thống tài khoản có quản trị viên duyệt thành viên.
 
@@ -47,8 +47,8 @@ Nội dung được tự soạn thành bản tóm tắt theo khung chương trì
 Cần **Node.js 20** trở lên.
 
 ```bash
-git clone https://github.com/k265520216275-blip/donalingo.git
-cd donalingo
+git clone https://github.com/k265520216275-blip/donathitho.git
+cd donathitho
 npm start
 ```
 
@@ -59,23 +59,23 @@ Trên Windows có thể nhấp đúp `start.bat`. Sau đó mở <http://localhos
 
 ## Bản phần mềm cho một người (không cần cài Node.js)
 
-Phần mềm donalingo chạy ngay trên máy cá nhân trong một cửa sổ riêng: **không đăng nhập, không cần Internet**, tiến độ lưu trên chính máy đó.
+Phần mềm donathitho chạy ngay trên máy cá nhân trong một cửa sổ riêng: **không đăng nhập, không cần Internet**, tiến độ lưu trên chính máy đó.
 
-**Tải về:** vào trang [Releases](https://github.com/k265520216275-blip/donalingo/releases) và chọn tệp hợp với máy:
+**Tải về:** vào trang [Releases](https://github.com/k265520216275-blip/donathitho/releases) và chọn tệp hợp với máy:
 
 | Hệ điều hành | Tệp | Cách dùng |
 |---|---|---|
-| Windows 10/11 (64-bit) | `donalingo-Setup-x.y.z.exe` | Bộ cài đặt: tạo lối tắt ngoài màn hình và trong menu Start |
-| Windows 10/11 (64-bit) | `donalingo-x.y.z-portable.exe` | Bản chạy luôn, không cần cài (chép vào USB được) |
-| macOS (chip Apple M) | `donalingo-x.y.z-mac-arm64.dmg` | Kéo vào thư mục Applications |
-| macOS (chip Intel) | `donalingo-x.y.z-mac-x64.dmg` | Kéo vào thư mục Applications |
-| Linux | `donalingo-x.y.z-linux.AppImage` | Cấp quyền chạy rồi mở |
+| Windows 10/11 (64-bit) | `donathitho-Setup-x.y.z.exe` | Bộ cài đặt: tạo lối tắt ngoài màn hình và trong menu Start |
+| Windows 10/11 (64-bit) | `donathitho-x.y.z-portable.exe` | Bản chạy luôn, không cần cài (chép vào USB được) |
+| macOS (chip Apple M) | `donathitho-x.y.z-mac-arm64.dmg` | Kéo vào thư mục Applications |
+| macOS (chip Intel) | `donathitho-x.y.z-mac-x64.dmg` | Kéo vào thư mục Applications |
+| Linux | `donathitho-x.y.z-linux.AppImage` | Cấp quyền chạy rồi mở |
 
 - Phần mềm chưa ký số, nên lần đầu mở Windows có thể hiện "Windows protected your PC": bấm **More info → Run anyway**. macOS: nhấp chuột phải vào ứng dụng → **Open**.
-- Lần mở đầu, donalingo hỏi tên để chào bạn; đổi tên trong **Cài đặt → Tên của bạn**. Tên lưu cùng thư mục với tiến độ.
-- Tiến độ học mặc định lưu ở `%APPDATA%\donalingo\data` (Windows), `~/Library/Application Support/donalingo/data` (macOS), `~/.config/donalingo/data` (Linux). **Đổi được trong Cài đặt → Nơi lưu tiến độ** (ví dụ sang ổ D, USB hoặc thư mục OneDrive): phần mềm chép tiến độ sang thư mục mới, giữ bản cũ để an toàn, rồi khởi động lại. Gỡ phần mềm hay cập nhật đều không xoá tiến độ.
+- Lần mở đầu, donathitho hỏi tên để chào bạn; đổi tên trong **Cài đặt → Tên của bạn**. Tên lưu cùng thư mục với tiến độ.
+- Tiến độ học mặc định lưu ở `%APPDATA%\donalingo\data` (Windows), `~/Library/Application Support/donalingo/data` (macOS), `~/.config/donalingo/data` (Linux); tên thư mục giữ như trước khi đổi tên ứng dụng để không mất tiến độ. **Đổi được trong Cài đặt → Nơi lưu tiến độ** (ví dụ sang ổ D, USB hoặc thư mục OneDrive): phần mềm chép tiến độ sang thư mục mới, giữ bản cũ để an toàn, rồi khởi động lại. Gỡ phần mềm hay cập nhật đều không xoá tiến độ.
 - **Cập nhật:** mỗi lần mở, phần mềm kiểm tra trang Releases. Bản cài đặt Windows và Linux tự tải bản mới trong nền rồi hỏi khởi động lại (hoặc tự cài khi đóng phần mềm). Bản portable và macOS chỉ báo có bản mới và mở trang tải về. Tiến độ học không mất khi cập nhật.
-- **Cài đặt → Phong cách**: chọn **Bento** (mặc định) hoặc **Donalingo gốc**.
+- **Cài đặt → Phong cách**: chọn **Bento** (mặc định) hoặc **Donathitho gốc**.
 
 **Tự đóng gói từ mã nguồn** (cần Node.js 20 trở lên):
 
@@ -91,7 +91,7 @@ Không cần phần mềm mà chỉ muốn bản web một người trên máy: 
 
 ## Giao diện Bento
 
-Phong cách Bento (theo bộ "bento" của ScreenBench) nằm trong tệp riêng `public/theme-bento.css`, nạp sau `public/styles.css` và chỉ ghi đè: nền xám đá, khối màu tím oải hương, vàng nghệ, xanh chanh, nút đen dạng viên thuốc, thanh menu điện thoại nổi màu đen. Giao diện donalingo gốc vẫn nguyên trong `styles.css`; đổi qua lại trong **Cài đặt → Phong cách**.
+Phong cách Bento (theo bộ "bento" của ScreenBench) nằm trong tệp riêng `public/theme-bento.css`, nạp sau `public/styles.css` và chỉ ghi đè: nền xám đá, khối màu tím oải hương, vàng nghệ, xanh chanh, nút đen dạng viên thuốc, thanh menu điện thoại nổi màu đen. Giao diện donathitho gốc vẫn nguyên trong `styles.css`; đổi qua lại trong **Cài đặt → Phong cách**.
 
 ## Chia sẻ qua Internet
 
@@ -162,20 +162,24 @@ HTML, CSS, JavaScript thuần (không framework) · Node.js `http` · three.js c
 - Biểu tượng các bài Đại số tuyến tính đồng bộ với các môn khác.
 
 **Trước đó**
-- Đổi tên thành donalingo, thêm 4 môn (Kinh tế chính trị, Giải tích 1, Pháp luật đại cương, Đại số tuyến tính), màn hình chọn môn sau khi đăng nhập, font toán cho Giải tích, dòng chủ quyền, ghi chú sản phẩm thử nghiệm.
+- Đổi tên thành donathitho, thêm 4 môn (Kinh tế chính trị, Giải tích 1, Pháp luật đại cương, Đại số tuyến tính), màn hình chọn môn sau khi đăng nhập, font toán cho Giải tích, dòng chủ quyền, ghi chú sản phẩm thử nghiệm.
 - `chia-se-internet.bat` tự thử lại khi Cloudflare báo lỗi 429 và không mở máy chủ trùng.
 
 Chi tiết từng đợt sửa và quy ước khi sửa tiếp: xem `GHI-CHU-SUA-DOI.md`.
 
+## Sử dụng trí tuệ nhân tạo (AI)
+
+Mã nguồn và bản nháp bài học, câu hỏi của một số môn được soạn với sự hỗ trợ của Claude (Anthropic), sau đó người làm đọc lại, sửa và đối chiếu giáo trình. Ứng dụng **không chứa và không chạy AI**, không gửi dữ liệu người học cho dịch vụ AI nào. Chi tiết từng phần, trách nhiệm và cách báo lỗi nội dung: [SU-DUNG-AI.md](SU-DUNG-AI.md).
+
 ## Tác giả
 
-© 2026 donalingo · Phát triển bởi **Thomas Doan** cho mục đích học tập và nghiên cứu.
+© 2026 donathitho · Phát triển bởi **Thomas Doan** cho mục đích học tập và nghiên cứu.
 
-Đây là sản phẩm thử nghiệm thiết kế và nghiên cứu, lấy cảm hứng từ cách học của Duolingo, phù hợp với tiến trình học tập cá nhân. "Duolingo" là nhãn hiệu của Duolingo, Inc.; dự án này không liên kết với Duolingo.
+Đây là sản phẩm thử nghiệm thiết kế và nghiên cứu, phục vụ tiến trình học tập cá nhân. Ứng dụng có tên cũ là donalingo, đổi thành donathitho từ phiên bản 1.4.0.
 
 ## Ký số
 
-Code signing policy: xem [CODE_SIGNING.md](CODE_SIGNING.md). donalingo đang xin chương trình ký số miễn phí của SignPath Foundation cho bộ cài Windows; khi chưa được ký, Windows có thể hiện cảnh báo SmartScreen lúc cài (bấm **More info → Run anyway**).
+Code signing policy: xem [CODE_SIGNING.md](CODE_SIGNING.md). donathitho đang xin chương trình ký số miễn phí của SignPath Foundation cho bộ cài Windows; khi chưa được ký, Windows có thể hiện cảnh báo SmartScreen lúc cài (bấm **More info → Run anyway**).
 
 ## Giấy phép
 
@@ -191,5 +195,3 @@ Thư viện và tài nguyên của bên khác (Lucide, KaTeX, three.js, ScreenBe
 - **Pháp luật đại cương:** tự soạn theo khung giáo trình, cập nhật văn bản luật hiện hành.
 
 Nội dung chỉ dùng để tự ôn tập, không thay thế giáo trình. Nếu bạn là tác giả tài liệu gốc và muốn chỉnh sửa hoặc gỡ phần nội dung liên quan, hãy mở một issue trên GitHub, nội dung sẽ được xử lý ngay.
-
-donalingo không liên kết hay được Duolingo bảo trợ. "Duolingo" là nhãn hiệu của Duolingo, Inc.

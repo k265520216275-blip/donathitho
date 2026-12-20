@@ -1,6 +1,6 @@
 @echo off
 chcp 65001 >nul
-title donalingo - Chia se qua Internet
+title donathitho - Chia se qua Internet
 cd /d "%~dp0"
 where cloudflared >nul 2>nul
 if errorlevel 1 (
@@ -19,10 +19,10 @@ rem Chi mo may chu moi khi cong 8081 chua co ai dung
 netstat -ano | findstr /r /c:":8081 .*LISTENING" >nul
 if errorlevel 1 (
   set TRUST_PROXY=1
-  start "donalingo - may chu" cmd /k "set TRUST_PROXY=1&& node server.js"
+  start "donathitho - may chu" cmd /k "set TRUST_PROXY=1&& node server.js"
   timeout /t 2 >nul
 ) else (
-  echo May chu donalingo da dang chay o cong 8081, dung lai may chu do.
+  echo May chu donathitho da dang chay o cong 8081, dung lai may chu do.
   echo Neu may chu do duoc mo bang start.bat, hay dong no roi chay lai tep nay de bat che do an toan cho Internet.
 )
 

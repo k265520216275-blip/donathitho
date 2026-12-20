@@ -1,6 +1,6 @@
 {
-  "appId": "com.thomasdoan.donalingo",
-  "appName": "donalingo",
+  "appId": "com.thomasdoan.donathitho",
+  "appName": "donathitho",
   "webDir": "mobile/www",
   "android": {
     "allowMixedContent": false

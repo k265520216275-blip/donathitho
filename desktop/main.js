@@ -1,9 +1,13 @@
-// donalingo bản phần mềm (Electron): chạy máy chủ donalingo ở chế độ một người dùng ngay trong ứng dụng
+// donathitho bản phần mềm (Electron): chạy máy chủ donathitho ở chế độ một người dùng ngay trong ứng dụng
 // rồi mở trong một cửa sổ riêng. Không cần cài Node.js, không cần tài khoản, không ra Internet.
 const { app, BrowserWindow, shell, Menu, ipcMain, dialog } = require('electron');
 const path = require('path');
 const fs = require('fs');
 const net = require('net');
+
+// Ứng dụng đổi tên từ donalingo: giữ thư mục dữ liệu cũ (%APPDATA%\donalingo) để không mất tiến độ, nơi lưu đã chọn và cài đặt giao diện.
+// Phải đặt trước requestSingleInstanceLock và trước khi app sẵn sàng.
+app.setPath('userData', path.join(app.getPath('appData'), 'donalingo'));
 
 // Chỉ cho mở một cửa sổ: mở lần hai thì đưa cửa sổ cũ lên trước
 if (!app.requestSingleInstanceLock()) app.quit();
@@ -33,7 +37,7 @@ function resolveDataDir() {
   const want = process.env.DONALINGO_DATA_DIR || readConfig().dataDir;
   if (want) {
     try { fs.mkdirSync(want, { recursive: true }); fs.accessSync(want, fs.constants.W_OK); return want; } catch {
-      dialog.showErrorBox('Không mở được nơi lưu tiến độ', `Thư mục "${want}" không dùng được (ổ đĩa đã rút ra hoặc không có quyền ghi).\nLần này donalingo dùng thư mục mặc định. Vào Cài đặt → Nơi lưu tiến độ để chọn lại.`);
+      dialog.showErrorBox('Không mở được nơi lưu tiến độ', `Thư mục "${want}" không dùng được (ổ đĩa đã rút ra hoặc không có quyền ghi).\nLần này donathitho dùng thư mục mặc định. Vào Cài đặt → Nơi lưu tiến độ để chọn lại.`);
     }
   }
   return DEFAULT_DATA();
@@ -46,7 +50,7 @@ async function switchDataDir(target) {
   if (hasProgress(target)) {
     const r = await dialog.showMessageBox(win, {
       type: 'question', buttons: ['Dùng tiến độ có sẵn ở đó', 'Chép tiến độ hiện tại đè lên', 'Huỷ'], defaultId: 0, cancelId: 2,
-      title: 'Thư mục đã có tiến độ', message: 'Thư mục này đã có tiến độ donalingo.', detail: target,
+      title: 'Thư mục đã có tiến độ', message: 'Thư mục này đã có tiến độ donathitho.', detail: target,
     });
     if (r.response === 2) return { ok: false, cancelled: true };
     if (r.response === 1) fs.cpSync(from, target, { recursive: true, force: true });
@@ -56,18 +60,18 @@ async function switchDataDir(target) {
   const c = readConfig();
   if (path.resolve(target) === path.resolve(DEFAULT_DATA())) delete c.dataDir; else c.dataDir = target;
   writeConfig(c);
-  await dialog.showMessageBox(win, { type: 'info', buttons: ['Khởi động lại'], title: 'Đã đổi nơi lưu tiến độ', message: 'donalingo sẽ khởi động lại để dùng thư mục mới.', detail: `Thư mục mới: ${target}\nBản cũ vẫn giữ ở: ${from} (xoá tay nếu không cần).` });
+  await dialog.showMessageBox(win, { type: 'info', buttons: ['Khởi động lại'], title: 'Đã đổi nơi lưu tiến độ', message: 'donathitho sẽ khởi động lại để dùng thư mục mới.', detail: `Thư mục mới: ${target}\nBản cũ vẫn giữ ở: ${from} (xoá tay nếu không cần).` });
   app.relaunch(); app.exit(0);
   return { ok: true };
 }
 ipcMain.handle('app:version', () => app.getVersion());
 ipcMain.handle('data-dir:get', () => ({ current: dataDirInUse, isDefault: path.resolve(dataDirInUse) === path.resolve(DEFAULT_DATA()), defaultDir: DEFAULT_DATA() }));
 ipcMain.handle('data-dir:choose', async () => {
-  const r = await dialog.showOpenDialog(win, { title: 'Chọn nơi lưu tiến độ donalingo', properties: ['openDirectory', 'createDirectory'], defaultPath: dataDirInUse });
+  const r = await dialog.showOpenDialog(win, { title: 'Chọn nơi lưu tiến độ donathitho', properties: ['openDirectory', 'createDirectory'], defaultPath: dataDirInUse });
   if (r.canceled || !r.filePaths[0]) return { ok: false, cancelled: true };
   let dir = r.filePaths[0];
-  // chọn một thư mục chung (ví dụ D:\) thì tạo thư mục con riêng cho donalingo
-  if (!hasProgress(dir) && path.basename(dir).toLowerCase() !== 'donalingo-data') dir = path.join(dir, 'donalingo-data');
+  // chọn một thư mục chung (ví dụ D:\) thì tạo thư mục con riêng cho donathitho
+  if (!hasProgress(dir) && !['donathitho-data', 'donalingo-data'].includes(path.basename(dir).toLowerCase())) dir = path.join(dir, 'donathitho-data');
   try { return await switchDataDir(dir); } catch (e) { dialog.showErrorBox('Không đổi được nơi lưu tiến độ', String(e.message || e)); return { ok: false }; }
 });
 ipcMain.handle('data-dir:reset', async () => {
@@ -89,7 +93,7 @@ function createWindow(port) {
   const origin = `http://localhost:${port}`;
   win = new BrowserWindow({
     width: 1280, height: 840, minWidth: 380, minHeight: 560,
-    title: 'donalingo', icon: path.join(__dirname, '..', 'build', 'icon.png'),
+    title: 'donathitho', icon: path.join(__dirname, '..', 'build', 'icon.png'),
     backgroundColor: '#e8e8e6', autoHideMenuBar: true, show: false,
     webPreferences: { contextIsolation: true, sandbox: true, nodeIntegration: false, spellcheck: false, preload: path.join(__dirname, 'preload.js') },
   });
@@ -107,7 +111,7 @@ function createWindow(port) {
    Bản portable và macOS (chưa ký số nên không tự cài được): chỉ báo có bản mới và mở trang tải về.
    Không có mạng hoặc GitHub lỗi: im lặng, lần mở sau kiểm tra lại.
    Bản Microsoft Store (MSIX): bỏ qua, Store tự cập nhật. */
-const RELEASES_URL = 'https://github.com/k265520216275-blip/donalingo/releases/latest';
+const RELEASES_URL = 'https://github.com/k265520216275-blip/donathitho/releases/latest';
 function setupUpdates() {
   if (!app.isPackaged) return; // chạy thử từ mã nguồn: không kiểm tra
   if (process.windowsStore) return; // bản Microsoft Store: Store tự cập nhật, không tải từ GitHub
@@ -126,7 +130,7 @@ function setupUpdates() {
     if (canInstall) return; // đang tự tải, chờ update-downloaded
     const r = await dialog.showMessageBox(win, {
       type: 'info', title: 'Có phiên bản mới', buttons: ['Mở trang tải về', 'Để sau'], defaultId: 0, cancelId: 1,
-      message: `donalingo ${info.version} đã phát hành (bạn đang dùng ${app.getVersion()}).`,
+      message: `donathitho ${info.version} đã phát hành (bạn đang dùng ${app.getVersion()}).`,
       detail: `${notes(info) ? notes(info) + '\n\n' : ''}Tải bản mới rồi thay cho bản đang dùng. Tiến độ học vẫn giữ nguyên.`,
     });
     if (r.response === 0) shell.openExternal(RELEASES_URL);
@@ -134,7 +138,7 @@ function setupUpdates() {
   autoUpdater.on('update-downloaded', async (info) => {
     const r = await dialog.showMessageBox(win, {
       type: 'info', title: 'Cập nhật đã sẵn sàng', buttons: ['Khởi động lại ngay', 'Để khi đóng phần mềm'], defaultId: 0, cancelId: 1,
-      message: `Đã tải xong donalingo ${info.version}.`,
+      message: `Đã tải xong donathitho ${info.version}.`,
       detail: `${notes(info) ? notes(info) + '\n\n' : ''}Tiến độ học được giữ nguyên khi cập nhật.`,
     });
     if (r.response === 0) setImmediate(() => autoUpdater.quitAndInstall());
@@ -150,7 +154,7 @@ app.whenReady().then(async () => {
     setTimeout(setupUpdates, 3000);
   } catch (err) {
     const { dialog } = require('electron');
-    dialog.showErrorBox('donalingo không khởi động được', String(err && err.message || err));
+    dialog.showErrorBox('donathitho không khởi động được', String(err && err.message || err));
     app.quit();
   }
 });

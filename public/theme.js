@@ -1,4 +1,4 @@
-/* Chọn phong cách: 'bento' (mặc định, theme-bento.css) hoặc 'classic' (donalingo gốc, chỉ styles.css).
+/* Chọn phong cách: 'bento' (mặc định, theme-bento.css) hoặc 'classic' (donathitho gốc, chỉ styles.css).
    Nạp trong <head> ngay sau thẻ link để không nháy giao diện. Lựa chọn lưu trong trình duyệt. */
 (function () {
   var KEY = 'donalingo-style';

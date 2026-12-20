@@ -1,10 +1,10 @@
-// Đóng gói donalingo cho Microsoft Store (MSIX/AppX).
+// Đóng gói donathitho cho Microsoft Store (MSIX/AppX).
 // Lý do có script: makeappx.exe trong bộ nhớ đệm của electron-builder (thư mục "win-codesign@1.1.0\…")
 // bị Windows báo "side-by-side configuration is incorrect"; chép bộ công cụ sang một thư mục thường thì chạy được.
-// Script chép bộ công cụ sang %TEMP%\donalingo-kit rồi gọi electron-builder với ELECTRON_BUILDER_WINDOWS_KITS_PATH.
+// Script chép bộ công cụ sang %TEMP%\donathitho-kit rồi gọi electron-builder với ELECTRON_BUILDER_WINDOWS_KITS_PATH.
 //
 //   npm run dist:store            gói nộp Store (dùng identityName/publisher trong package.json)
-//   npm run dist:store -- --thu   gói thử cài trên máy (tên gói donalingo.thu)
+//   npm run dist:store -- --thu   gói thử cài trên máy (tên gói donathitho.thu)
 const fs = require('fs');
 const os = require('os');
 const path = require('path');
@@ -20,11 +20,11 @@ const kitDir = (() => {
 })();
 
 const cli = [path.join(ROOT, 'node_modules', 'electron-builder', 'cli.js'), '--win', 'appx', '--publish', 'never'];
-if (process.argv.includes('--thu')) cli.push('-c.appx.identityName=donalingo.thu', '-c.appx.publisher=CN=donalingo-thu');
+if (process.argv.includes('--thu')) cli.push('-c.appx.identityName=donathitho.thu', '-c.appx.publisher=CN=donathitho-thu');
 
 const env = { ...process.env };
 if (kitDir) {
-  const plain = path.join(os.tmpdir(), 'donalingo-kit');
+  const plain = path.join(os.tmpdir(), 'donathitho-kit');
   fs.mkdirSync(plain, { recursive: true });
   for (const f of fs.readdirSync(kitDir)) fs.copyFileSync(path.join(kitDir, f), path.join(plain, f));
   env.ELECTRON_BUILDER_WINDOWS_KITS_PATH = plain;

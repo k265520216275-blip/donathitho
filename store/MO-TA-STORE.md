@@ -1,10 +1,10 @@
-# Nội dung trang donalingo trên Microsoft Store
+# Nội dung trang donathitho trên Microsoft Store
 
 Dán vào Partner Center → Submission → Store listings → Tiếng Việt (vi-VN). Không dùng chữ "Duolingo" ở bất kỳ ô nào.
 
 ## Mô tả (Description)
 
-donalingo giúp sinh viên ôn lý thuyết các môn đại cương theo từng bài nhỏ: đọc vài thẻ kiến thức ngắn, làm ngay vài câu hỏi, biết đúng sai và lời giải thích tức thì.
+donathitho giúp sinh viên ôn lý thuyết các môn đại cương theo từng bài nhỏ: đọc vài thẻ kiến thức ngắn, làm ngay vài câu hỏi, biết đúng sai và lời giải thích tức thì.
 
 Năm môn có sẵn:
 • Khoa học Trái Đất & Môi trường: 6 chương, 41 bài, 305 câu hỏi, 39 mô hình 3D tương tác
@@ -21,11 +21,11 @@ Sổ tay gom toàn bộ lý thuyết theo chương, có tìm kiếm. Mô hình 3
 
 Chạy hoàn toàn trên máy, không cần tài khoản, không quảng cáo, không thu thập dữ liệu. Tiến độ lưu trong thư mục bạn chọn. Có giao diện sáng và tối.
 
-Nội dung do tác giả tự tóm tắt theo khung chương trình từng môn, dùng để ôn tập; hãy đối chiếu với giáo trình và bài giảng của giảng viên.
+Về việc dùng AI: mã nguồn và bản nháp bài học, câu hỏi của một số môn được soạn với sự hỗ trợ của công cụ AI (Claude của Anthropic), sau đó tác giả đọc lại, sửa và đối chiếu giáo trình. Ứng dụng không chứa và không chạy AI, không tạo nội dung mới khi bạn học, không gửi dữ liệu ra ngoài. Nội dung dùng để tự ôn tập và có thể còn sai sót; hãy đối chiếu với giáo trình và bài giảng của giảng viên. Chi tiết: https://github.com/k265520216275-blip/donathitho/blob/main/SU-DUNG-AI.md
 
 ## Có gì mới trong phiên bản này (What's new)
 
-Phát hành lần đầu trên Microsoft Store.
+Ứng dụng đổi tên từ donalingo thành donathitho. Thêm trang công bố về việc sử dụng AI trong quá trình làm ứng dụng. Tiến độ học cũ được giữ nguyên.
 
 ## Tính năng nổi bật (Product features, mỗi dòng một ô)
 
@@ -59,6 +59,7 @@ Phát hành lần đầu trên Microsoft Store.
 
 - Danh mục (Category): Education (Giáo dục) → Study tools nếu có
 - Giá: Miễn phí
-- Chính sách quyền riêng tư: https://github.com/k265520216275-blip/donalingo/blob/main/CHINH-SACH-RIENG-TU.md
-- Trang hỗ trợ (Support contact): https://github.com/k265520216275-blip/donalingo/issues
+- Chính sách quyền riêng tư: https://github.com/k265520216275-blip/donathitho/blob/main/CHINH-SACH-RIENG-TU.md
+- Trang hỗ trợ (Support contact): https://github.com/k265520216275-blip/donathitho/issues
 - Bản quyền (Copyright): © 2026 Thomas Doan
+- Khai báo AI trong Partner Center (nếu được hỏi về "live generative AI content", mục 11.16): **Không**. Ứng dụng không tạo nội dung bằng AI khi chạy; việc dùng AI lúc phát triển đã ghi trong mô tả và trang SU-DUNG-AI.md.

@@ -1,6 +1,6 @@
 # Ghi công phần mềm và tài nguyên bên thứ ba
 
-donalingo dùng các thành phần dưới đây. Mỗi thành phần giữ giấy phép của tác giả gốc; giấy phép MIT của donalingo (tệp `LICENSE`) không thay thế các giấy phép này.
+donathitho dùng các thành phần dưới đây. Mỗi thành phần giữ giấy phép của tác giả gốc; giấy phép MIT của donathitho (tệp `LICENSE`) không thay thế các giấy phép này.
 
 | Thành phần | Dùng ở đâu | Giấy phép | Bản quyền |
 | --- | --- | --- | --- |

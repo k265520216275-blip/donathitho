@@ -23,4 +23,4 @@ fs.writeFileSync(path.join(out, 'login.html'), '<!DOCTYPE html><meta charset="ut
 fs.rmSync(path.join(out, 'login.js'), { force: true });
 
 const version = require(path.join(root, 'package.json')).version;
-console.log(`Đã dựng mobile/www cho donalingo ${version}`);
+console.log(`Đã dựng mobile/www cho donathitho ${version}`);

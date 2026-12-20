@@ -1,5 +1,5 @@
 'use strict';
-/* ===== donalingo – ứng dụng học lý thuyết theo bài nhỏ, nhiều môn ===== */
+/* ===== donathitho – ứng dụng học lý thuyết theo bài nhỏ, nhiều môn ===== */
 
 /* ---------- Tiện ích ---------- */
 const $ = (s, r = document) => r.querySelector(s);
@@ -313,11 +313,11 @@ function viewSubjects(root) {
 
   root.innerHTML = `
     <header class="pick-head">
-      <div class="pick-brand">${$('.brand-logo')?.outerHTML || ''}<span>donalingo</span></div>
+      <div class="pick-brand">${$('.brand-logo')?.outerHTML || ''}<span>donathitho</span></div>
       ${ME?.single && ME.named ? `<p class="hello">Chào <b>${esc(ME.name)}</b></p>` : ''}
       <h1 tabindex="-1">Chọn môn học</h1>
       <p class="muted">Mỗi môn có lộ trình, ôn tập, kiểm tra và sổ tay riêng. XP và chuỗi ngày tính chung.</p>
-      <p class="pick-note">Sản phẩm thử nghiệm thiết kế và nghiên cứu, lấy cảm hứng từ Duolingo, phục vụ tiến trình học tập cá nhân. Không liên kết với Duolingo.</p>
+      <p class="pick-note">Sản phẩm thử nghiệm thiết kế và nghiên cứu, phục vụ tiến trình học tập cá nhân. Mã nguồn và một phần nội dung được soạn với sự hỗ trợ của AI (Claude), ứng dụng không chạy AI và không gửi dữ liệu ra ngoài. <a href="https://github.com/k265520216275-blip/donathitho/blob/main/SU-DUNG-AI.md" target="_blank" rel="noopener">Về việc dùng AI</a></p>
     </header>
     <div class="pick-list">${SUBJECTS.map((s) => {
       const units = ALL_UNITS.filter((u) => u.subject === s.id);
@@ -1186,7 +1186,7 @@ $('#nameInput')?.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e
   if (ME.single && !ME.named) await askName();
 })();
 
-/* ---------- Bản phần mềm: chọn nơi lưu tiến độ (chỉ có khi chạy trong phần mềm donalingo) ---------- */
+/* ---------- Bản phần mềm: chọn nơi lưu tiến độ (chỉ có khi chạy trong phần mềm donathitho) ---------- */
 async function showDataBox() {
   const D = window.donalingoDesktop, box = $('#dataBox');
   if (!D || !box) return;

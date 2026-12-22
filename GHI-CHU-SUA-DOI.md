@@ -292,3 +292,10 @@ Thư mục `web-tai-khoan` là bản chính, đang phát triển tiếp: bản w
 - Đổi tên kho GitHub thành `donathitho` (GitHub tự chuyển hướng địa chỉ cũ, bản 1.3.0 vẫn tìm được bản cập nhật).
 - Đã thử: đăng ký và đăng nhập, học trọn một bài (trắc nghiệm, đúng/sai, ghép cặp, sắp xếp), lưu tiến độ, các trang Ôn tập, Kiểm tra, Sổ tay, Mô hình 3D, Quản trị, phong cách gốc ở chế độ sáng; phần mềm Electron mở đúng thư mục tiến độ cũ sau khi đổi tên.
 - Lưu ý khi thử phần mềm: Electron trên Windows không đọc biến `APPDATA`, đặt biến này không tách được dữ liệu thử khỏi dữ liệu thật.
+
+### Đợt 23: Pháp luật đại cương chương 1–3 theo bộ bài tập của lớp (chưa phát hành)
+- Đối chiếu với bài tập chương 1 (Nhà nước) và chương 2 (pháp luật, quan hệ pháp luật, thực hiện và vi phạm pháp luật) trong sách bài giảng – bài tập của học phần. Chỉ dùng để xác định chủ đề cần có; câu hỏi và lý thuyết viết lại bằng lời mình, không chép nguyên văn, không đưa ảnh sách vào kho.
+- Lý thuyết bổ sung trong `pldc-1-3.js`: bản chất Nhà nước CHXHCN Việt Nam; quan hệ đối nội và đối ngoại; các biến thể chính thể (quân chủ hạn chế thời tư sản, cộng hòa quý tộc) và bảng so sánh cộng hòa đại nghị, tổng thống, hỗn hợp; nhà nước liên minh; Luật Tổ chức chính quyền địa phương 72/2025/QH15, Luật Tổ chức Chính phủ 63/2025/QH15; phân quyền, phân cấp, ủy quyền; tính dân tộc và tính mở của pháp luật; định nghĩa QPPL theo Luật 64/2025/QH15; các dạng giả định, quy định, chế tài (cố định, không cố định); năng lực chủ thể của pháp nhân; ba điều kiện phát sinh quan hệ pháp luật; sự kiện pháp lý phủ định và các cách phân loại khác; định nghĩa thực hiện pháp luật; các bước phân tích tình huống vi phạm (đồng phạm, cấu thành hình thức, chưa đạt); một hành vi chịu nhiều loại trách nhiệm.
+- Ngân hàng đề: thêm vào cuối `BANK.p1/p2/p3` (dùng `push`, không chèn giữa để giữ mã câu cũ) 27 câu Đúng/Sai có giải thích, 17 câu trắc nghiệm và 7 câu tình huống tự soạn. PLĐC từ 300 lên 353 câu.
+- `index.html`: `pldc-1-3.js?v=2`.
+- Đã thử trên máy chủ nháp (cổng 8099, dữ liệu nháp): trang chọn môn đếm đúng 353 câu, bảng 4 cột hiển thị ở màn rộng và 375 px, không lỗi console.

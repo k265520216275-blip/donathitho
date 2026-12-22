@@ -23,6 +23,12 @@ COURSE.units.push({
         { t: 'flow', h: 'Quan điểm Mác – Lênin',
           steps: ['Ba lần phân công lao động xã hội', 'Năng suất tăng, xuất hiện của cải dư thừa', 'Chế độ tư hữu ra đời', 'Xã hội phân hóa thành giai cấp đối kháng', 'Mâu thuẫn giai cấp không thể điều hòa', 'Nhà nước ra đời'],
           note: 'Ba lần phân công: chăn nuôi tách khỏi trồng trọt; thủ công nghiệp tách khỏi nông nghiệp; thương nghiệp xuất hiện. Hai tiền đề: kinh tế (tư hữu) và xã hội (giai cấp).' },
+        { t: 'table', h: 'Ba lần phân công lao động để lại gì?', head: ['Lần', 'Nội dung', 'Hệ quả xã hội'],
+          rows: [
+            ['Thứ nhất', 'Chăn nuôi tách khỏi trồng trọt', 'Có của cải dư thừa, mầm mống tư hữu; gia đình cá thể bắt đầu tách khỏi thị tộc'],
+            ['Thứ hai', 'Thủ công nghiệp tách khỏi nông nghiệp', 'Cần nhiều sức lao động, số nô lệ tăng; phân hóa giàu nghèo rõ hơn'],
+            ['Thứ ba', 'Thương nghiệp ra đời', 'Xuất hiện tầng lớp thương nhân không trực tiếp sản xuất nhưng chi phối người sản xuất; mâu thuẫn giai cấp gay gắt'],
+          ] },
         { t: 'text', icon: '🇻🇳', h: 'Trường hợp phương Đông và Việt Nam',
           body: 'Ở phương Đông, nhà nước xuất hiện sớm khi phân hóa giai cấp chưa sâu sắc, do thêm các nhu cầu <b>trị thủy</b>, làm thủy lợi và <b>chống ngoại xâm</b>. Nhà nước Văn Lang – Âu Lạc là ví dụ tiêu biểu.' },
         { t: 'tip', body: 'Mẹo nhớ: theo Mác – Lênin, nhà nước là <b>sản phẩm và biểu hiện của những mâu thuẫn giai cấp không thể điều hòa được</b>. Bẫy hay gặp: chọn “nhà nước có từ khi có con người” là <mark>sai</mark>.' },
@@ -41,6 +47,14 @@ COURSE.units.push({
       cards: [
         { t: 'text', icon: '🧩', h: 'Bản chất nhà nước có hai mặt',
           body: '<b>Tính giai cấp</b>: nhà nước là bộ máy để giai cấp thống trị duy trì sự thống trị về <mark>kinh tế, chính trị, tư tưởng</mark>.<br><b>Tính xã hội</b>: nhà nước còn phải giải quyết các công việc chung của xã hội như giao thông, y tế, giáo dục, phòng chống thiên tai, giữ trật tự công cộng.' },
+        { t: 'text', icon: '📌', h: 'Định nghĩa nhà nước',
+          body: 'Nhà nước là <b>tổ chức đặc biệt của quyền lực chính trị</b>, có <mark>bộ máy chuyên làm nhiệm vụ cưỡng chế</mark> và thực hiện các chức năng quản lý, nhằm duy trì trật tự xã hội và bảo vệ địa vị của giai cấp cầm quyền.<br>Nhà nước chỉ xuất hiện khi xã hội đã có giai cấp, tồn tại cùng với giai cấp, và thay đổi khi tương quan giữa các giai cấp thay đổi.' },
+        { t: 'table', h: 'Tính giai cấp biểu hiện ở ba mặt', head: ['Mặt thống trị', 'Biểu hiện'],
+          rows: [
+            ['Kinh tế', 'Giai cấp cầm quyền nắm tư liệu sản xuất chủ yếu, buộc giai cấp khác phụ thuộc mình về kinh tế; giữ vai trò cơ sở cho hai mặt còn lại'],
+            ['Chính trị', 'Dùng bộ máy nhà nước, pháp luật, quân đội, tòa án để giữ quyền lực'],
+            ['Tư tưởng', 'Đưa hệ tư tưởng của mình thành hệ tư tưởng chủ đạo qua giáo dục, tuyên truyền, tôn giáo'],
+          ] },
         { t: 'tip', body: 'Hai mặt này <b>luôn đi cùng nhau</b>. Nhà nước nào cũng có cả tính giai cấp và tính xã hội; chỉ khác nhau ở mức độ biểu hiện tùy kiểu nhà nước và giai đoạn lịch sử.' },
         { t: 'grid', h: '5 đặc trưng của nhà nước',
           items: [
@@ -95,6 +109,20 @@ COURSE.units.push({
         { t: 'flow', h: 'Bốn kiểu nhà nước theo lịch sử',
           steps: ['Chủ nô (chiếm hữu nô lệ)', 'Phong kiến', 'Tư sản', 'Xã hội chủ nghĩa'],
           note: 'Ba kiểu đầu dựa trên chế độ tư hữu về tư liệu sản xuất; kiểu XHCN dựa trên chế độ công hữu về tư liệu sản xuất chủ yếu. Hình thái cộng sản nguyên thủy không có nhà nước.' },
+        { t: 'table', h: 'Bốn kiểu nhà nước: nguồn gốc và cơ sở', head: ['Kiểu', 'Hoàn cảnh ra đời', 'Cơ sở kinh tế', 'Cơ sở xã hội'],
+          rows: [
+            ['Chủ nô', 'Chế độ thị tộc – bộ lạc tan rã', 'Chủ nô sở hữu tư liệu sản xuất và cả nô lệ', 'Chủ nô và nô lệ; ngoài ra có thợ thủ công, dân tự do'],
+            ['Phong kiến', 'Chế độ chiếm hữu nô lệ sụp đổ', 'Địa chủ sở hữu ruộng đất, chiếm một phần sức lao động của nông dân', 'Địa chủ và nông dân'],
+            ['Tư sản', 'Cách mạng tư sản xóa bỏ chế độ phong kiến', 'Tư hữu tư bản về máy móc, nhà xưởng; bóc lột giá trị thặng dư', 'Tư sản và vô sản'],
+            ['XHCN', 'Kết quả của cách mạng XHCN', 'Công hữu về tư liệu sản xuất chủ yếu', 'Quyền lực thuộc về giai cấp công nhân và nhân dân lao động'],
+          ] },
+        { t: 'table', h: 'Bốn kiểu nhà nước: chức năng, hình thức, bộ máy', head: ['Kiểu', 'Chức năng nổi bật', 'Hình thức', 'Bộ máy'],
+          rows: [
+            ['Chủ nô', 'Bảo vệ sở hữu của chủ nô, đàn áp nô lệ; chiến tranh xâm lược; làm thủy lợi', 'Quân chủ hoặc cộng hòa; đơn nhất', 'Lúc đầu đơn giản, chủ yếu là quân đội, cảnh sát, tòa án'],
+            ['Phong kiến', 'Bảo vệ sở hữu ruộng đất, nô dịch tư tưởng bằng tôn giáo; đắp đê, khai hoang', 'Chủ yếu là quân chủ; đơn nhất', 'Thống nhất từ trung ương tới địa phương, vua nắm quyền cao nhất'],
+            ['Tư sản', 'Bảo vệ chế độ tư hữu tư bản; mở rộng ảnh hưởng quốc tế', 'Cộng hòa hoặc quân chủ lập hiến; đơn nhất hoặc liên bang', 'Thường theo tam quyền phân lập: nghị viện, chính phủ, tòa án'],
+            ['XHCN', 'Quản lý kinh tế, văn hóa, xã hội; bảo vệ Tổ quốc; hợp tác quốc tế', 'Cộng hòa dân chủ; đơn nhất hoặc liên bang', 'Cơ quan quyền lực, hành chính, xét xử, kiểm sát'],
+          ] },
         { t: 'tip', body: 'Bẫy thường gặp: “Ký hiệp định thương mại với nước ngoài” là chức năng <b>đối ngoại</b>; “Phòng chống dịch bệnh trong nước” là <b>đối nội</b>. Hãy hỏi: hoạt động này hướng vào <mark>trong</mark> hay <mark>ra ngoài</mark> lãnh thổ?' },
       ],
       quiz: [
@@ -118,6 +146,13 @@ COURSE.units.push({
             ['Cộng hòa quý tộc', 'Quyền bầu cơ quan tối cao chỉ thuộc tầng lớp quý tộc', 'Chủ yếu thời cổ đại, trung đại'],
             ['Cộng hòa dân chủ', 'Quyền lực tối cao thuộc cơ quan do Nhân dân bầu ra trong thời hạn nhất định', 'Đại nghị (Đức), tổng thống (Mỹ), hỗn hợp hay lưỡng tính (Pháp), cộng hòa XHCN (Việt Nam)'],
           ] },
+        { t: 'table', h: 'Hai dạng quân chủ hạn chế thời tư sản', head: ['Tiêu chí', 'Quân chủ nhị nguyên', 'Quân chủ đại nghị'],
+          rows: [
+            ['Vai trò nhà vua', 'Nắm quyền hành pháp thực sự', 'Chủ yếu là biểu tượng quốc gia, không có thực quyền'],
+            ['Nghị viện', 'Nắm quyền lập pháp, chia quyền với vua', 'Lập pháp và lập ra Chính phủ'],
+            ['Chính phủ', 'Do nhà vua chi phối', 'Nắm hành pháp, chịu trách nhiệm trước nghị viện'],
+            ['Ví dụ thường nêu', 'Ma-rốc, Cô-oét, Mô-na-cô', 'Anh, Nhật Bản, Thụy Điển, Đan Mạch, Thái Lan, Campuchia'],
+          ] },
         { t: 'table', h: 'Ba dạng cộng hòa dân chủ hiện đại',
           head: ['Tiêu chí', 'Đại nghị', 'Tổng thống', 'Hỗn hợp (lưỡng tính)'],
           rows: [
@@ -131,7 +166,7 @@ COURSE.units.push({
           rows: [
             ['Nhà nước đơn nhất', 'Một chủ quyền, một hệ thống cơ quan nhà nước và một hệ thống pháp luật thống nhất', 'Việt Nam, Pháp, Nhật Bản'],
             ['Nhà nước liên bang', 'Hai hay nhiều thành viên hợp lại; có hai hệ thống cơ quan nhà nước và hai hệ thống pháp luật (liên bang và bang)', 'Mỹ, Đức, Nga, Ấn Độ'],
-            ['Nhà nước liên minh', 'Liên kết <b>tạm thời</b> của các nhà nước độc lập vì một mục đích (quân sự, kinh tế); thành viên vẫn giữ chủ quyền, không có hệ thống cơ quan và pháp luật chung cho mọi công dân; dễ tan rã hoặc chuyển thành liên bang', 'Hoa Kỳ giai đoạn 1781–1789'],
+            ['Nhà nước liên minh', 'Liên kết tạm thời của các nhà nước độc lập vì một mục đích (quân sự, kinh tế); thành viên vẫn giữ chủ quyền, không có hệ thống cơ quan và pháp luật chung cho mọi công dân; dễ tan rã hoặc chuyển thành liên bang', 'Hoa Kỳ giai đoạn 1781–1789'],
           ] },
         { t: 'text', icon: '🗳️', h: 'Chế độ chính trị',
           body: 'Là tổng thể <b>phương pháp, thủ đoạn</b> mà nhà nước dùng để thực hiện quyền lực. Gồm <mark>chế độ dân chủ</mark> (dân chủ thực sự hoặc dân chủ hình thức) và <mark>chế độ phản dân chủ</mark> (độc tài, phát xít).' },
@@ -156,11 +191,18 @@ COURSE.units.push({
         { t: 'text', icon: '🎖️', h: 'Chủ tịch nước',
           body: '<b>Người đứng đầu Nhà nước</b>, thay mặt nước CHXHCN Việt Nam về đối nội và đối ngoại. Do Quốc hội bầu trong số đại biểu Quốc hội. Công bố Hiến pháp, luật, pháp lệnh; <b>thống lĩnh lực lượng vũ trang</b>, giữ chức Chủ tịch Hội đồng quốc phòng và an ninh.' },
         { t: 'text', icon: '🏢', h: 'Chính phủ',
-          body: '<b>Cơ quan hành chính nhà nước cao nhất</b>, thực hiện <mark>quyền hành pháp</mark>, là cơ quan chấp hành của Quốc hội. Gồm Thủ tướng, các Phó Thủ tướng, Bộ trưởng và Thủ trưởng cơ quan ngang bộ. Thủ tướng do Quốc hội bầu trong số đại biểu Quốc hội.' },
+          body: '<b>Cơ quan hành chính nhà nước cao nhất</b>, thực hiện <mark>quyền hành pháp</mark>, là cơ quan chấp hành của Quốc hội. Gồm Thủ tướng, các Phó Thủ tướng, Bộ trưởng và Thủ trưởng cơ quan ngang bộ. Thủ tướng do Quốc hội bầu trong số đại biểu Quốc hội. Nhiệm kỳ Quốc hội khóa XVI, Chính phủ có <b>14 bộ và 3 cơ quan ngang bộ</b>.' },
         { t: 'grid', h: 'Cơ quan tư pháp',
           items: [
             ['⚖️', 'Tòa án nhân dân', 'Cơ quan xét xử, thực hiện quyền tư pháp. Xét xử công khai, Thẩm phán và Hội thẩm độc lập, chỉ tuân theo pháp luật'],
             ['🔎', 'Viện kiểm sát nhân dân', 'Thực hành quyền công tố và kiểm sát hoạt động tư pháp'],
+          ] },
+        { t: 'table', h: 'Tòa án và Viện kiểm sát: ba cấp từ 1/7/2025', head: ['Cấp', 'Tòa án nhân dân', 'Viện kiểm sát nhân dân'],
+          rows: [
+            ['Trung ương', 'TAND tối cao, có các Tòa Phúc thẩm: phúc thẩm án sơ thẩm của cấp tỉnh; giám đốc thẩm, tái thẩm', 'VKSND tối cao'],
+            ['Cấp tỉnh', 'TAND tỉnh, thành phố: phúc thẩm án của tòa khu vực; sơ thẩm một số vụ án theo luật định', 'VKSND tỉnh, thành phố'],
+            ['Khu vực', 'TAND khu vực: chủ yếu xét xử sơ thẩm', 'VKSND khu vực'],
+            ['Đã kết thúc hoạt động', 'TAND cấp cao, TAND cấp huyện', 'VKSND cấp cao, VKSND cấp huyện'],
           ] },
         { t: 'table', h: 'Ai thực hiện quyền gì?',
           head: ['Quyền', 'Cơ quan thực hiện chủ yếu'],
@@ -185,7 +227,7 @@ COURSE.units.push({
       id: 'p1l6', icon: '🧭', title: 'Địa phương & nguyên tắc tổ chức',
       cards: [
         { t: 'text', icon: '🗺️', h: 'Chính quyền địa phương hai cấp',
-          body: 'Theo <b>Hiến pháp 2013 sửa đổi, bổ sung năm 2025</b> (hiệu lực từ <mark>1/7/2025</mark>), chính quyền địa phương tổ chức ở <b>hai cấp</b>: <mark>cấp tỉnh</mark> (tỉnh, thành phố trực thuộc trung ương) và <mark>cấp xã</mark> (xã, phường, đặc khu). <b>Cấp huyện không còn</b>. Văn bản cần nhớ: <b>Luật Tổ chức chính quyền địa phương 2025</b> (số 72/2025/QH15) và <b>Luật Tổ chức Chính phủ 2025</b> (số 63/2025/QH15); theo Luật Tổ chức Chính phủ, Chính phủ là cơ quan hành chính nhà nước cao nhất, thực hiện quyền hành pháp, là cơ quan chấp hành của Quốc hội.' },
+          body: 'Theo <b>Hiến pháp 2013 sửa đổi, bổ sung năm 2025</b> (Nghị quyết 203/2025/QH15), từ <mark>1/7/2025</mark> chính quyền địa phương tổ chức ở <b>hai cấp</b>: <mark>cấp tỉnh</mark> (tỉnh, thành phố trực thuộc trung ương) và <mark>cấp xã</mark> (xã, phường, đặc khu). <b>Cấp huyện không còn</b>. Văn bản cần nhớ: <b>Luật Tổ chức chính quyền địa phương 2025</b> (số 72/2025/QH15) và <b>Luật Tổ chức Chính phủ 2025</b> (số 63/2025/QH15); theo Luật Tổ chức Chính phủ, Chính phủ là cơ quan hành chính nhà nước cao nhất, thực hiện quyền hành pháp, là cơ quan chấp hành của Quốc hội.' },
         { t: 'table', h: 'Phân quyền, phân cấp, ủy quyền',
           head: ['Cách giao', 'Nội dung', 'Ai chịu trách nhiệm'],
           rows: [
@@ -247,7 +289,7 @@ COURSE.units.push({
 
 /* =========================== CHƯƠNG 2 =========================== */
 COURSE.units.push({
-  id: 'p2', subject: 'pldc', title: 'Chương 2', name: 'Những vấn đề cơ bản về pháp luật', icon: '⚖️', color: 'green',
+  id: 'p2', subject: 'pldc', title: 'Chương 2A', name: 'Những vấn đề cơ bản về pháp luật', icon: '⚖️', color: 'green',
   lessons: [
     {
       id: 'p2l1', icon: '🌱', title: 'Nguồn gốc & bản chất pháp luật',
@@ -287,11 +329,20 @@ COURSE.units.push({
             ['🖋️', 'Tính xác định chặt chẽ về hình thức', 'Nội dung rõ ràng, chính xác; thể hiện bằng hình thức nhất định (văn bản); ban hành theo trình tự, thủ tục luật định'],
             ['🛡️', 'Tính được bảo đảm bằng nhà nước', 'Nhà nước bảo đảm bằng nhiều biện pháp: giáo dục, thuyết phục, kinh tế và cả cưỡng chế'],
           ] },
-        { t: 'table', h: 'Pháp luật khác đạo đức, điều lệ',
-          head: ['Tiêu chí', 'Pháp luật', 'Đạo đức hoặc điều lệ tổ chức'],
+        { t: 'table', h: 'Cách trình bày khác: bốn đặc trưng của pháp luật', head: ['Đặc trưng', 'Nội dung'],
+          rows: [
+            ['Tính xã hội', 'Phản ánh nhu cầu khách quan của xã hội, giải quyết những vấn đề phổ biến'],
+            ['Tính ý chí', 'Thể hiện ý chí của giai cấp cầm quyền, được nâng lên thành ý chí nhà nước'],
+            ['Tính quy phạm', 'Là khuôn mẫu xử sự rõ ràng, nêu giới hạn được làm, phải làm, không được làm; chặt chẽ về hình thức'],
+            ['Tính quyền lực', 'Do cơ quan nhà nước có thẩm quyền ban hành và bảo đảm thực hiện, khi cần thì cưỡng chế'],
+          ] },
+        { t: 'table', h: 'Quy phạm pháp luật khác quy phạm xã hội',
+          head: ['Tiêu chí', 'Pháp luật', 'Đạo đức, tập quán, tín điều tôn giáo, điều lệ'],
           rows: [
             ['Chủ thể đặt ra', 'Nhà nước', 'Cộng đồng hoặc tổ chức'],
             ['Phạm vi', 'Mọi chủ thể trong phạm vi điều chỉnh', 'Cộng đồng hoặc thành viên tổ chức'],
+            ['Ý chí', 'Ý chí nhà nước', 'Ý chí chung của cộng đồng hoặc của các thành viên'],
+            ['Tính chất', 'Bắt buộc chung', 'Chủ yếu tự nguyện, tự giác'],
             ['Bảo đảm', 'Có thể bằng cưỡng chế nhà nước', 'Dư luận, lương tâm, kỷ luật nội bộ'],
           ] },
         { t: 'grid', h: '3 chức năng của pháp luật',
@@ -327,7 +378,7 @@ COURSE.units.push({
           body: '<b>Văn bản quy phạm pháp luật</b> là hình thức <mark>chủ yếu</mark>. Bên cạnh đó:<br>• <b>Tập quán</b> được áp dụng trong quan hệ dân sự khi các bên không có thỏa thuận và pháp luật không quy định, nhưng không được trái nguyên tắc cơ bản của pháp luật dân sự (Điều 5 <b>Bộ luật Dân sự 2015</b>).<br>• <b>Án lệ</b> do Hội đồng Thẩm phán Tòa án nhân dân tối cao lựa chọn, công bố và được Tòa án nghiên cứu, áp dụng.' },
         { t: 'tip', body: 'Bẫy: Việt Nam <b>có</b> thừa nhận án lệ và tập quán, nhưng chúng chỉ là hình thức <b>bổ sung</b>. Câu “Việt Nam chỉ có một hình thức pháp luật là văn bản” là <mark>sai</mark>; câu “Văn bản QPPL là hình thức chủ yếu” là <mark>đúng</mark>.' },
         { t: 'text', icon: '📄', h: 'Văn bản QPPL và văn bản áp dụng pháp luật',
-          body: '<b>Văn bản QPPL</b>: chứa quy tắc xử sự chung, áp dụng nhiều lần, cho nhiều đối tượng (ví dụ: Luật Giao thông đường bộ).<br><b>Văn bản áp dụng pháp luật</b>: cá biệt, áp dụng một lần cho chủ thể xác định (ví dụ: quyết định xử phạt anh A, bản án đối với bị cáo B).' },
+          body: '<b>Văn bản QPPL</b>: chứa quy tắc xử sự chung, áp dụng nhiều lần, cho nhiều đối tượng (ví dụ: Luật Trật tự, an toàn giao thông đường bộ 2024).<br><b>Văn bản áp dụng pháp luật</b>: cá biệt, áp dụng một lần cho chủ thể xác định (ví dụ: quyết định xử phạt anh A, bản án đối với bị cáo B).' },
       ],
       quiz: [
         { t: 'mc', q: 'Hình thức pháp luật chủ yếu ở Việt Nam hiện nay là:', o: ['Văn bản quy phạm pháp luật', 'Tập quán pháp', 'Tiền lệ pháp', 'Học thuyết pháp lý'], a: 0 },
@@ -351,12 +402,20 @@ COURSE.units.push({
           ] },
         { t: 'text', icon: '🔬', h: 'Phân tích một ví dụ',
           body: 'Điều 132 <b>Bộ luật Hình sự 2015</b> (khái quát): <i>Người nào thấy người khác đang ở trong tình trạng nguy hiểm đến tính mạng, tuy có điều kiện mà không cứu giúp dẫn đến hậu quả người đó chết</i> → <mark>giả định</mark>; <i>thì bị phạt cảnh cáo, cải tạo không giam giữ đến 02 năm hoặc phạt tù từ 03 tháng đến 02 năm</i> → <mark>chế tài</mark>. Bộ phận <b>quy định</b> (phải cứu giúp) được hiểu ngầm.' },
+        { t: 'table', h: 'Tách bộ phận của vài quy phạm khác', head: ['Quy phạm (tóm lược)', 'Giả định', 'Quy định', 'Chế tài'],
+          rows: [
+            ['Điều 27 Hiến pháp 2013: tuổi bầu cử, ứng cử', 'Công dân đủ 18 tuổi; công dân đủ 21 tuổi', 'Có quyền bầu cử; có quyền ứng cử', 'Không nêu'],
+            ['Khoản 3 Điều 30 BLDS 2015: trẻ mất sớm', 'Hai trường hợp: sống từ 24 giờ trở lên rồi chết; sống dưới 24 giờ', 'Phải khai sinh và khai tử; không phải, trừ khi cha mẹ đẻ yêu cầu', 'Không nêu'],
+            ['Điều 145 BLHS 2015: xâm hại người từ đủ 13 đến dưới 16 tuổi', 'Người đủ 18 tuổi trở lên thực hiện hành vi mà điều luật mô tả', 'Hiểu ngầm: không được làm', 'Phạt tù từ 01 năm đến 05 năm (khoản 1)'],
+          ] },
+        { t: 'text', icon: '🧾', h: 'Quy phạm và điều luật không trùng nhau',
+          body: '• Một quy phạm có thể nằm gọn trong một điều luật; một điều luật cũng có thể chứa <b>nhiều quy phạm</b> (mỗi khoản một quy phạm).<br>• <mark>Trật tự</mark> giả định, quy định, chế tài có thể thay đổi.<br>• Điều luật có thể <b>không ghi đủ</b> ba bộ phận, hoặc viện dẫn bộ phận còn lại ở điều khoản khác.' },
         { t: 'table', h: 'Mỗi bộ phận có nhiều dạng',
           head: ['Bộ phận', 'Các dạng', 'Ví dụ'],
           rows: [
             ['Giả định', 'Giản đơn (một điều kiện) hoặc phức tạp (nhiều điều kiện)', '“Người nào trộm cắp tài sản trị giá từ 2 triệu đồng trở lên...” nêu nhiều điều kiện'],
             ['Quy định', 'Dứt khoát (chỉ một cách xử sự) hoặc không dứt khoát (cho chọn); theo nội dung: cấm, bắt buộc, cho phép', '“Phải đội mũ bảo hiểm” là quy định dứt khoát, bắt buộc'],
-            ['Chế tài', '<b>Cố định</b>: nêu đúng một biện pháp, một mức. <b>Không cố định</b>: nêu khung hoặc cho lựa chọn', '“Phạt tù từ 02 năm đến 07 năm” là chế tài không cố định'],
+            ['Chế tài', 'Cố định: nêu đúng một biện pháp, một mức. Không cố định: nêu khung hoặc cho lựa chọn', '“Phạt tù từ 02 năm đến 07 năm” là chế tài không cố định'],
           ] },
         { t: 'grid', h: 'Các loại chế tài',
           items: [
@@ -381,6 +440,12 @@ COURSE.units.push({
       cards: [
         { t: 'text', icon: '🌳', h: 'Hệ thống pháp luật là gì?',
           body: 'Là tổng thể các quy phạm pháp luật có mối liên hệ nội tại thống nhất, được phân thành các chế định, ngành luật và thể hiện trong các văn bản. Xem xét ở hai mặt: <mark>hệ thống cấu trúc</mark> (bên trong) và <mark>hệ thống văn bản QPPL</mark> (bên ngoài).' },
+        { t: 'grid', h: 'Ba đặc điểm của hệ thống pháp luật',
+          items: [
+            ['🔗', 'Thống nhất', 'Các quy phạm liên hệ với nhau, không mâu thuẫn, chồng chéo'],
+            ['🧱', 'Phân chia thành bộ phận', 'Chia thành ngành luật, chế định, quy phạm theo tính chất quan hệ xã hội'],
+            ['🌍', 'Khách quan', 'Hình thành do nhu cầu điều chỉnh của đời sống kinh tế – xã hội, không tùy ý người làm luật'],
+          ] },
         { t: 'flow', h: 'Hệ thống cấu trúc: từ nhỏ đến lớn',
           steps: ['Quy phạm pháp luật', 'Chế định pháp luật', 'Ngành luật', 'Hệ thống pháp luật'],
           note: 'Chế định là nhóm QPPL điều chỉnh một nhóm quan hệ xã hội cùng loại (ví dụ: chế định thừa kế, chế định hợp đồng trong ngành luật dân sự).' },
@@ -399,6 +464,15 @@ COURSE.units.push({
             ['👷', 'Luật Lao động', 'Quan hệ giữa người lao động và người sử dụng lao động'],
             ['💍', 'Luật Hôn nhân và gia đình', 'Quan hệ hôn nhân, cha mẹ con, các thành viên gia đình'],
           ] },
+        { t: 'table', h: 'Các ngành luật khác', head: ['Ngành luật', 'Chế định tiêu biểu'],
+          rows: [
+            ['Luật Đất đai', 'Quản lý nhà nước về đất đai; sử dụng đất'],
+            ['Luật Tài chính', 'Lập và chấp hành ngân sách; thu, chi ngân sách'],
+            ['Luật Kinh tế', 'Thành lập, hoạt động của doanh nghiệp; hợp đồng kinh doanh; phá sản'],
+            ['Tố tụng hình sự, dân sự, hành chính', 'Người tiến hành và người tham gia tố tụng; chứng cứ; sơ thẩm, phúc thẩm'],
+            ['Công pháp quốc tế', 'Quan hệ giữa các quốc gia: điều ước, lãnh thổ, biển, ngoại giao'],
+            ['Tư pháp quốc tế', 'Quan hệ dân sự có yếu tố nước ngoài'],
+          ] },
         { t: 'tip', body: 'Phân biệt: <b>ngành luật</b> (ví dụ ngành luật hình sự) là khái niệm cấu trúc, còn <b>văn bản</b> (ví dụ Bộ luật Hình sự 2015) là nguồn chứa quy phạm. Một ngành luật có thể nằm trong nhiều văn bản. Ngành <mark>Luật Hiến pháp</mark> giữ vị trí chủ đạo trong hệ thống ngành luật.' },
       ],
       quiz: [
@@ -413,10 +487,10 @@ COURSE.units.push({
       id: 'p2l6', icon: '🪜', title: 'Hệ thống văn bản QPPL',
       cards: [
         { t: 'text', icon: '📘', h: 'Luật Ban hành văn bản QPPL 2025',
-          body: 'Luật Ban hành văn bản quy phạm pháp luật <b>2025</b> (thay thế Luật 2015) quy định hệ thống văn bản QPPL, thẩm quyền và trình tự ban hành. Văn bản QPPL được chia thành hai nhóm lớn: <mark>văn bản luật</mark> (Hiến pháp, bộ luật, luật, nghị quyết của Quốc hội) và <mark>văn bản dưới luật</mark>.' },
+          body: 'Luật Ban hành văn bản quy phạm pháp luật <b>2025</b> (số 64/2025/QH15, hiệu lực từ 1/4/2025, thay Luật 2015; được Luật 87/2025/QH15 sửa đổi từ 1/7/2025) quy định hệ thống văn bản QPPL, thẩm quyền và trình tự ban hành. Văn bản QPPL được chia thành hai nhóm lớn: <mark>văn bản luật</mark> (Hiến pháp, bộ luật, luật, nghị quyết của Quốc hội) và <mark>văn bản dưới luật</mark>.' },
         { t: 'flow', h: 'Thứ bậc hiệu lực (khái quát, từ cao xuống)',
           steps: ['Hiến pháp', 'Bộ luật, luật, nghị quyết của Quốc hội', 'Pháp lệnh, nghị quyết của Ủy ban thường vụ Quốc hội', 'Lệnh, quyết định của Chủ tịch nước', 'Nghị định, nghị quyết của Chính phủ', 'Quyết định của Thủ tướng Chính phủ', 'Thông tư của Bộ trưởng, Thủ trưởng cơ quan ngang bộ', 'Văn bản của HĐND, UBND cấp tỉnh', 'Văn bản của HĐND, UBND cấp xã'],
-          note: 'Ngoài ra còn có: nghị quyết của Hội đồng Thẩm phán và thông tư của Chánh án Tòa án nhân dân tối cao, thông tư của Viện trưởng Viện kiểm sát nhân dân tối cao, quyết định của Tổng Kiểm toán nhà nước, các nghị quyết liên tịch.' },
+          note: 'Ngoài ra còn có: nghị quyết của Hội đồng Thẩm phán và thông tư của Chánh án Tòa án nhân dân tối cao, thông tư của Viện trưởng Viện kiểm sát nhân dân tối cao, thông tư của Tổng Kiểm toán nhà nước (theo Luật 2015 là quyết định), nghị quyết liên tịch, thông tư liên tịch.' },
         { t: 'table', h: 'Cơ quan nào ban hành văn bản gì?',
           head: ['Chủ thể', 'Văn bản QPPL'],
           rows: [
@@ -425,9 +499,18 @@ COURSE.units.push({
             ['Chủ tịch nước', 'Lệnh, quyết định'],
             ['Chính phủ', 'Nghị định, nghị quyết'],
             ['Thủ tướng Chính phủ', 'Quyết định'],
-            ['Bộ trưởng, Thủ trưởng cơ quan ngang bộ', 'Thông tư'],
-            ['Hội đồng nhân dân', 'Nghị quyết'],
-            ['Ủy ban nhân dân', 'Quyết định'],
+            ['Hội đồng Thẩm phán TAND tối cao', 'Nghị quyết'],
+            ['Chánh án TAND tối cao, Viện trưởng VKSND tối cao, Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Tổng Kiểm toán nhà nước', 'Thông tư; phối hợp với nhau thì ra thông tư liên tịch'],
+            ['Ủy ban thường vụ Quốc hội hoặc Chính phủ cùng Đoàn Chủ tịch Ủy ban Trung ương MTTQ Việt Nam', 'Nghị quyết liên tịch'],
+            ['Hội đồng nhân dân cấp tỉnh, cấp xã', 'Nghị quyết'],
+            ['Ủy ban nhân dân cấp tỉnh, cấp xã; Chủ tịch Ủy ban nhân dân cấp tỉnh', 'Quyết định'],
+          ] },
+        { t: 'table', h: 'Hiến pháp, luật, văn bản dưới luật', head: ['Tiêu chí', 'Hiến pháp', 'Luật, bộ luật', 'Văn bản dưới luật'],
+          rows: [
+            ['Ai ban hành', 'Quốc hội', 'Quốc hội', 'Các cơ quan, người có thẩm quyền khác'],
+            ['Tỉ lệ thông qua (Điều 85 Hiến pháp)', 'Ít nhất 2/3 tổng số đại biểu Quốc hội', 'Quá nửa tổng số đại biểu Quốc hội', 'Tùy loại văn bản'],
+            ['Giá trị pháp lý', 'Cao nhất', 'Dưới Hiến pháp', 'Thấp hơn luật'],
+            ['Nội dung', 'Vấn đề cơ bản nhất: chế độ chính trị, quyền con người, bộ máy nhà nước', 'Vấn đề cơ bản của từng lĩnh vực', 'Chi tiết hóa, tổ chức thi hành theo thẩm quyền'],
           ] },
         { t: 'grid', h: 'Nguyên tắc về hiệu lực',
           items: [
@@ -439,6 +522,14 @@ COURSE.units.push({
         { t: 'tip', body: 'Mẹo nhớ tên văn bản: <b>Quốc hội</b> ra <mark>luật</mark>; <b>UBTVQH</b> ra <mark>pháp lệnh</mark>; <b>Chủ tịch nước</b> ra <mark>lệnh</mark>; <b>Chính phủ</b> ra <mark>nghị định</mark>; <b>Thủ tướng</b> ra <mark>quyết định</mark>; <b>Bộ trưởng</b> ra <mark>thông tư</mark>. Bẫy: “Nghị định của Thủ tướng” là <b>sai</b>.' },
         { t: 'text', icon: '🔭', h: 'Hiệu lực theo ba phương diện',
           body: 'Văn bản QPPL có hiệu lực về <b>thời gian</b> (thời điểm bắt đầu và chấm dứt hiệu lực), <b>không gian</b> (phạm vi lãnh thổ áp dụng) và <b>đối tượng</b> (cơ quan, tổ chức, cá nhân chịu sự tác động).' },
+        { t: 'table', h: 'Khi nào có hiệu lực, khi nào hết?', head: ['Vấn đề', 'Quy định (Luật 64/2025/QH15)'],
+          rows: [
+            ['Bắt đầu, văn bản trung ương', 'Ghi trong văn bản, không sớm hơn 45 ngày kể từ ngày thông qua hoặc ký ban hành (Điều 53)'],
+            ['Bắt đầu, văn bản địa phương', 'Không sớm hơn 10 ngày kể từ ngày thông qua hoặc ký ban hành (Điều 53)'],
+            ['Thủ tục rút gọn, trường hợp đặc biệt', 'Có thể có hiệu lực ngay từ ngày thông qua hoặc ký, phải đăng tải ngay'],
+            ['Hết hiệu lực', 'Hết thời hạn ghi trong văn bản; bị chính cơ quan ban hành thay thế, sửa đổi; bị bãi bỏ (Điều 57)'],
+            ['Khác với điều ước quốc tế', 'Áp dụng điều ước mà Việt Nam là thành viên, trừ Hiến pháp (Điều 58)'],
+          ] },
       ],
       quiz: [
         { t: 'mc', q: 'Văn bản có hiệu lực pháp lý cao nhất trong hệ thống pháp luật Việt Nam là:', o: ['Hiến pháp', 'Bộ luật Dân sự', 'Nghị quyết của Quốc hội', 'Pháp lệnh'], a: 0 },
@@ -472,7 +563,7 @@ COURSE.units.push({
 
 /* =========================== CHƯƠNG 3 =========================== */
 COURSE.units.push({
-  id: 'p3', subject: 'pldc', title: 'Chương 3', name: 'Quan hệ pháp luật, thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý', icon: '🔗', color: 'orange',
+  id: 'p3', subject: 'pldc', title: 'Chương 2B', name: 'Quan hệ pháp luật, thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý', icon: '🔗', color: 'orange',
   lessons: [
     {
       id: 'p3l1', icon: '🤝', title: 'Quan hệ pháp luật & chủ thể',
@@ -500,6 +591,13 @@ COURSE.units.push({
           body: 'Cần đủ <mark>ba điều kiện</mark>: (1) có <b>quy phạm pháp luật</b> điều chỉnh; (2) các bên có <b>năng lực chủ thể</b> phù hợp (năng lực pháp luật và năng lực hành vi); (3) xảy ra (hoặc không xảy ra, với sự kiện phủ định) <b>sự kiện pháp lý</b> mà quy phạm dự liệu. Thiếu một điều kiện thì chưa có quan hệ cụ thể.' },
         { t: 'text', icon: '🏢', h: 'Chủ thể là ai?',
           body: '<b>Cá nhân</b> (công dân, người nước ngoài, người không quốc tịch) và <b>tổ chức</b> (pháp nhân, cơ quan nhà nước...). Muốn là chủ thể, phải có <mark>năng lực chủ thể</mark> = năng lực pháp luật + năng lực hành vi. Với pháp nhân, hai năng lực này <b>xuất hiện đồng thời</b>.' },
+        { t: 'table', h: 'Pháp nhân theo BLDS 2015', head: ['Nội dung', 'Quy định'],
+          rows: [
+            ['Bốn điều kiện (Điều 74)', 'Thành lập hợp pháp; có cơ cấu tổ chức; có tài sản độc lập và tự chịu trách nhiệm bằng tài sản đó; nhân danh mình tham gia quan hệ pháp luật'],
+            ['Pháp nhân thương mại (Điều 75)', 'Mục tiêu chính là lợi nhuận và chia lợi nhuận cho thành viên: doanh nghiệp, tổ chức kinh tế khác'],
+            ['Pháp nhân phi thương mại (Điều 76)', 'Không đặt mục tiêu chính là lợi nhuận, có lãi cũng không chia: cơ quan nhà nước, quỹ từ thiện, doanh nghiệp xã hội...'],
+            ['Không phải pháp nhân (Điều 84)', 'Chi nhánh, văn phòng đại diện: chỉ là đơn vị phụ thuộc của pháp nhân'],
+          ] },
         { t: 'tip', body: 'Bẫy: Em bé mới sinh <b>có</b> năng lực pháp luật (ví dụ: được hưởng thừa kế) nhưng <b>chưa có</b> năng lực hành vi; người dưới 6 tuổi không có năng lực hành vi dân sự, giao dịch do người đại diện thực hiện. Năng lực pháp luật là <mark>tiền đề</mark>, năng lực hành vi là <mark>điều kiện</mark> để tự mình tham gia.' },
       ],
       quiz: [
@@ -535,7 +633,13 @@ COURSE.units.push({
           rows: [
             ['Hậu quả pháp lý', 'Làm phát sinh, làm thay đổi, làm chấm dứt quan hệ pháp luật'],
             ['Số lượng sự kiện', 'Đơn giản (một sự kiện là đủ) hoặc phức hợp (cần nhiều sự kiện, ví dụ hưởng lương hưu cần đủ tuổi và đủ năm đóng bảo hiểm)'],
-            ['Sự có mặt trên thực tế', '<b>Khẳng định</b>: sự kiện phải xảy ra. <b>Phủ định</b>: chính việc sự kiện <b>không</b> xảy ra mới làm phát sinh hậu quả, ví dụ được kết hôn khi không đang có vợ hoặc chồng'],
+            ['Sự có mặt trên thực tế', 'Khẳng định: sự kiện phải xảy ra. Phủ định: chính việc sự kiện không xảy ra mới làm phát sinh hậu quả, ví dụ được kết hôn khi không đang có vợ hoặc chồng'],
+          ] },
+        { t: 'table', h: 'Một sự kiện, nhiều hậu quả', head: ['Ông Q qua đời vì bệnh', 'Quan hệ pháp luật bị tác động'],
+          rows: [
+            ['Chấm dứt', 'Quan hệ hôn nhân với vợ; hợp đồng lao động ông đang làm'],
+            ['Phát sinh', 'Quan hệ thừa kế giữa những người được hưởng di sản'],
+            ['Thay đổi', 'Khoản nợ ông vay: người thừa kế trả thay, chỉ trong phạm vi di sản (Điều 615 BLDS 2015)'],
           ] },
       ],
       quiz: [
@@ -558,6 +662,13 @@ COURSE.units.push({
             ['Thi hành', 'Chủ động làm điều pháp luật bắt buộc', 'Quy phạm bắt buộc', 'Nộp thuế, nhập ngũ, đội mũ bảo hiểm'],
             ['Sử dụng', 'Thực hiện quyền, có thể làm hoặc không làm', 'Quy phạm cho phép', 'Khiếu nại, kết hôn, lập di chúc'],
             ['Áp dụng', 'Cơ quan, người có thẩm quyền ra quyết định cá biệt, mang tính quyền lực nhà nước', 'Mọi loại', 'Cảnh sát lập biên bản xử phạt; Tòa án ra bản án'],
+          ] },
+        { t: 'grid', h: 'Bốn đặc điểm của áp dụng pháp luật',
+          items: [
+            ['🏛️', 'Mang tính quyền lực nhà nước', 'Có tổ chức, do cơ quan, người có thẩm quyền tiến hành'],
+            ['📑', 'Thủ tục chặt chẽ', 'Phải theo đúng hình thức, trình tự pháp luật quy định'],
+            ['🎯', 'Điều chỉnh cá biệt', 'Nhắm tới chủ thể xác định trong một vụ việc cụ thể'],
+            ['💡', 'Đòi hỏi sáng tạo', 'Quy phạm là khuôn mẫu chung, người áp dụng phải vận dụng cho đúng vụ việc, không được trái luật'],
           ] },
         { t: 'grid', h: 'Khi nào cần áp dụng pháp luật?',
           items: [
@@ -599,6 +710,12 @@ COURSE.units.push({
             ['Chủ thể', 'Cá nhân, tổ chức có năng lực trách nhiệm pháp lý'],
             ['Khách thể', 'Quan hệ xã hội được pháp luật bảo vệ bị xâm hại'],
           ] },
+        { t: 'table', h: 'Lỗi, động cơ, mục đích', head: ['Yếu tố', 'Là gì?', 'Ví dụ: N giật túi xách để có tiền trả nợ'],
+          rows: [
+            ['Lỗi', 'Thái độ tâm lý đối với hành vi và hậu quả', 'Cố ý trực tiếp: biết sai mà vẫn muốn lấy túi'],
+            ['Động cơ', 'Điều thúc đẩy bên trong', 'Vụ lợi, cần tiền trả nợ'],
+            ['Mục đích', 'Kết quả muốn đạt được', 'Chiếm đoạt tài sản'],
+          ] },
         { t: 'flow', h: 'Cách phân tích một tình huống vi phạm',
           steps: ['Có hành vi trái pháp luật không?', 'Chủ thể: đủ tuổi, có năng lực trách nhiệm pháp lý?', 'Khách thể: quan hệ xã hội nào bị xâm hại?', 'Mặt khách quan: hành vi, hậu quả, quan hệ nhân quả', 'Mặt chủ quan: lỗi, động cơ, mục đích', 'Kết luận loại vi phạm và trách nhiệm pháp lý'],
           note: 'Thiếu một dấu hiệu (ví dụ chưa chứng minh được quan hệ nhân quả) thì chưa đủ căn cứ kết luận có vi phạm. Với tội có cấu thành hình thức như cướp tài sản, tội hoàn thành ngay khi có hành vi tấn công hoặc đe dọa nhằm chiếm đoạt, dù chưa lấy được tài sản. Người canh gác, đưa đón trong vụ án vẫn là đồng phạm (người giúp sức). Giết người mà nạn nhân được cứu sống vẫn là phạm tội giết người, ở giai đoạn chưa đạt.' },
@@ -625,6 +742,13 @@ COURSE.units.push({
             ['Vô ý vì quá tự tin', 'Thấy trước hậu quả có thể xảy ra', 'Cho rằng hậu quả không xảy ra hoặc ngăn ngừa được'],
             ['Vô ý do cẩu thả', 'Không thấy trước hậu quả, dù phải thấy trước và có thể thấy trước', 'Không có thái độ vì không nhận thức được'],
           ] },
+        { t: 'table', h: 'Xác định lỗi: lý trí và ý chí', head: ['Hình thức lỗi', 'Thấy trước hậu quả?', 'Muốn hậu quả?', 'Ví dụ'],
+          rows: [
+            ['Cố ý trực tiếp', 'Có', 'Mong muốn', 'Đốt kho hàng của đối thủ để kho cháy'],
+            ['Cố ý gián tiếp', 'Có', 'Không muốn nhưng để mặc', 'Đốt kho, biết có người ngủ bên trong nhưng mặc kệ; người đó chết'],
+            ['Vô ý vì quá tự tin', 'Có', 'Không muốn, tin là tránh được', 'Đốt rác sát kho, tin mình dập kịp nhưng lửa lan'],
+            ['Vô ý do cẩu thả', 'Không, dù phải thấy và có thể thấy', 'Không muốn', 'Quên tắt bếp khi rời đi, gây cháy kho'],
+          ] },
         { t: 'tip', body: 'Mẹo phân biệt nhanh:<br>• <b>Mong muốn</b> → cố ý trực tiếp.<br>• <b>Để mặc</b>, “sao cũng được” → cố ý gián tiếp.<br>• <b>Thấy trước nhưng tin là không sao</b> → vô ý vì quá tự tin.<br>• <b>Không hề nghĩ tới</b> dù lẽ ra phải nghĩ tới → vô ý do cẩu thả.<br>Bẫy: cố ý gián tiếp và vô ý quá tự tin đều “thấy trước”; khác ở chỗ <mark>để mặc</mark> hay <mark>tin tưởng ngăn được</mark>.' },
         { t: 'grid', h: 'Bốn loại vi phạm pháp luật',
           items: [
@@ -635,6 +759,15 @@ COURSE.units.push({
           ] },
         { t: 'text', icon: '🧪', h: 'Ví dụ phân loại',
           body: 'Đi xe máy vượt đèn đỏ → <b>hành chính</b>.<br>Thuê nhà nhưng không trả tiền đúng hạn → <b>dân sự</b>.<br>Công chức tự ý bỏ việc nhiều ngày → <b>kỷ luật</b>.<br>Trộm cắp tài sản có giá trị lớn → <b>hình sự</b>.' },
+        { t: 'table', h: 'Vi phạm sinh viên dễ mắc', head: ['Hành vi', 'Vì sao trái luật', 'Trách nhiệm có thể gặp'],
+          rows: [
+            ['Ở trọ lâu mà không đăng ký tạm trú', 'Ở ngoài xã, phường thường trú từ 30 ngày trở lên phải đăng ký tạm trú (Điều 27 Luật Cư trú 2020)', 'Hành chính'],
+            ['Phát, dán tờ rơi bừa bãi', 'Ảnh hưởng mỹ quan, trật tự an toàn giao thông', 'Hành chính'],
+            ['Lôi kéo người vào đa cấp trái phép', 'Đưa thông tin gian dối, bắt nộp tiền để tham gia', 'Hành chính; nặng thì hình sự (Điều 174, 217a BLHS 2015)'],
+            ['Thi hộ, nhờ thi hộ', 'Vi phạm quy chế thi, gian lận trong giáo dục', 'Kỷ luật của trường; có thể bị phạt hành chính'],
+            ['Photo giáo trình đem bán', 'Sao chép tác phẩm để kinh doanh khi chưa được phép', 'Dân sự, hành chính; quy mô lớn có thể hình sự (Điều 225 BLHS 2015)'],
+          ] },
+        { t: 'tip', body: 'Mức phạt tiền nằm trong các <b>nghị định xử phạt</b> và hay thay đổi, nên khi cần con số hãy tra nghị định <mark>đang có hiệu lực</mark>. Khi làm bài, trước hết xác định đúng <b>loại vi phạm</b> và <b>quan hệ xã hội bị xâm hại</b>.' },
       ],
       quiz: [
         { t: 'mc', q: 'A biết mình bắn có thể trúng người đi đường nhưng vẫn bắn chim vì cho rằng “trúng ai thì trúng”. Lỗi của A là:', o: ['Cố ý gián tiếp', 'Cố ý trực tiếp', 'Vô ý vì quá tự tin', 'Vô ý do cẩu thả'], a: 0, why: 'Thấy trước hậu quả, không mong muốn nhưng để mặc.' },
@@ -759,4 +892,43 @@ window.BANK.p3.push(
   { t: 'mc', q: 'Tình huống: Ông L giăng dây điện trần quanh ao cá để chống trộm, biết có thể làm chết người nhưng mặc kệ, “ai vào thì tự chịu”. Một người đi qua bị điện giật chết. Lỗi của ông L là:', o: ['Cố ý gián tiếp', 'Cố ý trực tiếp', 'Vô ý vì quá tự tin', 'Vô ý do cẩu thả'], a: 0, why: 'Ông L thấy trước hậu quả, không mong muốn nhưng có ý thức để mặc cho hậu quả xảy ra.' },
   { t: 'mc', q: 'Tình huống: Cây trong vườn nhà A bật gốc vì giông, đổ vào làm hỏng mái nhà B. Giữa A và B có thể phát sinh quan hệ pháp luật nào?', o: ['Quan hệ pháp luật dân sự về bồi thường thiệt hại ngoài hợp đồng', 'Quan hệ pháp luật hình sự', 'Quan hệ pháp luật hành chính', 'Không phát sinh quan hệ nào'], a: 0, why: 'Thiệt hại về tài sản giữa các cá nhân bình đẳng thuộc quan hệ dân sự; cơn giông là sự biến làm phát sinh quan hệ.' },
   { t: 'mc', q: 'Tình huống: M (17 tuổi) lái xe máy 110 cm³, không đội mũ bảo hiểm. Hành vi của M là:', o: ['Vi phạm hành chính', 'Vi phạm hình sự', 'Vi phạm kỷ luật', 'Không vi phạm vì M chưa thành niên'], a: 0, why: 'Phải đủ 18 tuổi mới được lái xe trên 50 cm³ và phải đội mũ bảo hiểm; từ đủ 16 tuổi bị xử phạt về mọi vi phạm hành chính.' },
+);
+
+/* Bổ sung ngân hàng câu hỏi chương 1–3 (12/2026): chỉ nối thêm vào cuối, không chèn giữa */
+window.BANK.p1.push(
+  { t: 'tf', q: 'Cơ sở kinh tế của nhà nước phong kiến là chế độ sở hữu của địa chủ phong kiến đối với ruộng đất.', a: true, why: 'Địa chủ nắm ruộng đất và chiếm một phần sức lao động của nông dân; đây là điểm khác với nhà nước chủ nô, nơi chủ nô sở hữu cả nô lệ.' },
+  { t: 'tf', q: 'Từ ngày 1/7/2025, hệ thống Tòa án nhân dân vẫn gồm bốn cấp, trong đó có Tòa án nhân dân cấp huyện.', a: false, why: 'Tòa án nhân dân tổ chức theo ba cấp: tối cao, cấp tỉnh, khu vực. TAND cấp cao và TAND cấp huyện đã kết thúc hoạt động.' },
+  { t: 'tf', q: 'Bộ máy của các nhà nước tư sản thường được tổ chức theo nguyên tắc tam quyền phân lập.', a: true, why: 'Lập pháp, hành pháp, tư pháp giao cho nghị viện, chính phủ, tòa án. Việt Nam không theo nguyên tắc này: quyền lực nhà nước là thống nhất, có phân công, phối hợp, kiểm soát.' },
+  { t: 'mc', q: 'Lần phân công lao động xã hội nào làm xuất hiện tầng lớp không trực tiếp sản xuất nhưng chi phối người sản xuất?', o: ['Lần thứ ba, khi thương nghiệp ra đời', 'Lần thứ nhất, khi chăn nuôi tách khỏi trồng trọt', 'Lần thứ hai, khi thủ công nghiệp tách khỏi nông nghiệp', 'Cả ba lần đều chưa làm xuất hiện tầng lớp này'], a: 0, why: 'Thương nhân đứng giữa những người sản xuất, không làm ra sản phẩm nhưng chi phối họ về kinh tế.' },
+  { t: 'mc', q: 'Giai cấp cầm quyền đưa quan điểm của mình vào trường học, sách báo để cả xã hội tiếp nhận. Đây là sự thống trị về:', o: ['Tư tưởng', 'Kinh tế', 'Quân sự', 'Lãnh thổ'], a: 0, why: 'Tính giai cấp của nhà nước biểu hiện ở ba mặt: kinh tế, chính trị, tư tưởng. Truyền bá hệ tư tưởng thuộc mặt thứ ba.' },
+  { t: 'mc', q: 'Điểm khác giữa quân chủ nhị nguyên và quân chủ đại nghị là ở quân chủ nhị nguyên:', o: ['Nhà vua nắm quyền hành pháp thực sự', 'Nhà vua chỉ là biểu tượng của quốc gia', 'Không có nghị viện nắm quyền lập pháp', 'Người đứng đầu nhà nước do dân bầu'], a: 0, why: 'Ở quân chủ nhị nguyên, vua giữ hành pháp và nghị viện giữ lập pháp; ở quân chủ đại nghị, vua không có thực quyền.' },
+  { t: 'mc', q: 'Tình huống: Giả sử Quốc hội có 480 đại biểu, 315 đại biểu biểu quyết tán thành một dự thảo sửa đổi Hiến pháp. Kết luận đúng là:', o: ['Chưa được thông qua vì cần ít nhất 320 phiếu', 'Được thông qua vì đã quá nửa số đại biểu', 'Được thông qua vì chỉ cần ít nhất 241 phiếu', 'Chưa được thông qua vì cần ít nhất 360 phiếu'], a: 0, why: 'Sửa đổi Hiến pháp cần ít nhất 2/3 tổng số đại biểu Quốc hội (Điều 85, Điều 120 Hiến pháp 2013): 480 × 2/3 = 320. Mức quá nửa (241) chỉ dùng cho luật, nghị quyết thông thường.' },
+  { t: 'mc', q: 'Tình huống: Tháng 9/2026, Tòa án nhân dân khu vực xử sơ thẩm vụ tranh chấp của bà T. Bà kháng cáo hợp lệ. Tòa nào xét xử phúc thẩm?', o: ['Tòa án nhân dân cấp tỉnh', 'Tòa án nhân dân cấp cao', 'Tòa án nhân dân cấp huyện', 'Tòa án nhân dân khu vực khác'], a: 0, why: 'Từ 1/7/2025, bản án sơ thẩm của TAND khu vực do TAND cấp tỉnh phúc thẩm; TAND cấp cao và cấp huyện không còn.' },
+  { t: 'mc', q: 'Tình huống: Nước Y có Tổng thống do dân bầu trực tiếp, có quyền bổ nhiệm Thủ tướng và giải tán hạ viện; Chính phủ chịu trách nhiệm trước nghị viện; cả nước chỉ có một hiến pháp và một hệ thống pháp luật. Hình thức nhà nước của Y là:', o: ['Cộng hòa hỗn hợp, cấu trúc đơn nhất', 'Cộng hòa tổng thống, cấu trúc đơn nhất', 'Cộng hòa đại nghị, cấu trúc liên bang', 'Cộng hòa hỗn hợp, cấu trúc liên bang'], a: 0, why: 'Tổng thống thực quyền do dân bầu cùng Chính phủ chịu trách nhiệm trước nghị viện là cộng hòa hỗn hợp; một hệ thống pháp luật duy nhất là đơn nhất.' },
+  { t: 'mc', q: 'Tình huống: Ở quốc gia Z thời xưa, ruộng đất tập trung trong tay một số ít người; nông dân nhận ruộng cày cấy và nộp tô; vua nắm cả lập pháp, hành pháp và xét xử. Z thuộc kiểu nhà nước:', o: ['Phong kiến', 'Chủ nô', 'Tư sản', 'Xã hội chủ nghĩa'], a: 0, why: 'Sở hữu ruộng đất của địa chủ, bóc lột địa tô và vua nắm quyền tối cao là đặc điểm của nhà nước phong kiến.' },
+);
+window.BANK.p2.push(
+  { t: 'tf', q: 'Nội quy của một câu lạc bộ sinh viên có hiệu lực bắt buộc chung đối với toàn xã hội.', a: false, why: 'Nội quy, điều lệ là quy phạm xã hội, chỉ ràng buộc thành viên. Tính bắt buộc chung là đặc điểm của quy phạm pháp luật.' },
+  { t: 'tf', q: 'Theo Luật Ban hành văn bản quy phạm pháp luật 2025, Tổng Kiểm toán nhà nước ban hành văn bản quy phạm pháp luật dưới hình thức thông tư.', a: true, why: 'Điều 4 Luật 64/2025/QH15 quy định là thông tư; theo Luật 2015 trước đây là quyết định.' },
+  { t: 'tf', q: 'Trong một điều luật, giả định, quy định và chế tài luôn phải được viết đúng theo thứ tự đó.', a: false, why: 'Trật tự các bộ phận có thể thay đổi, có bộ phận còn được hiểu ngầm hoặc viện dẫn ở điều khoản khác.' },
+  { t: 'tf', q: 'Một điều luật có thể chứa nhiều quy phạm pháp luật.', a: true, why: 'Mỗi khoản của điều luật có thể là một quy phạm riêng, ví dụ các khoản của Điều 30 BLDS 2015 về khai sinh, khai tử.' },
+  { t: 'mc', q: 'Từ 1/7/2025, chủ thể nào được bổ sung vào danh sách ban hành văn bản quy phạm pháp luật?', o: ['Chủ tịch Ủy ban nhân dân cấp tỉnh', 'Chủ tịch Hội đồng nhân dân cấp tỉnh', 'Giám đốc sở thuộc cấp tỉnh', 'Chủ tịch Ủy ban nhân dân cấp huyện'], a: 0, why: 'Luật 87/2025/QH15 bổ sung quyết định của Chủ tịch UBND cấp tỉnh và quyết định của UBND cấp xã vào Điều 4 Luật 64/2025/QH15.' },
+  { t: 'mc', q: 'Yêu cầu các quy phạm pháp luật không mâu thuẫn, chồng chéo nhau phản ánh đặc điểm nào của hệ thống pháp luật?', o: ['Tính thống nhất', 'Tính khách quan', 'Tính giai cấp', 'Sự phân chia thành bộ phận'], a: 0, why: 'Các quy phạm có liên hệ nội tại thống nhất, tạo thành một chỉnh thể.' },
+  { t: 'mc', q: 'Tình huống: Một bộ ký ban hành thông tư ngày 1/9/2026 theo thủ tục thông thường. Ngày nào sau đây không thể được chọn làm ngày có hiệu lực?', o: ['1/10/2026', '20/10/2026', '1/11/2026', '1/12/2026'], a: 0, why: 'Văn bản của cơ quan trung ương có hiệu lực không sớm hơn 45 ngày kể từ ngày ký (Điều 53 Luật 64/2025/QH15). Đến 1/10/2026 mới được 30 ngày.' },
+  { t: 'mc', q: 'Tình huống: Một thông tư và một nghị định đang có hiệu lực quy định khác nhau về cùng một thủ tục; thông tư ban hành sau. Cần áp dụng:', o: ['Nghị định, vì có hiệu lực pháp lý cao hơn', 'Thông tư, vì được ban hành sau', 'Thông tư, vì quy định chi tiết hơn', 'Văn bản nào có lợi hơn cho cơ quan'], a: 0, why: 'Khác cấp hiệu lực thì áp dụng văn bản có hiệu lực pháp lý cao hơn. Quy tắc “ban hành sau” chỉ dùng cho văn bản của cùng một cơ quan (Điều 58 Luật 64/2025/QH15).' },
+  { t: 'mc', q: 'Tình huống: Một luật của Việt Nam quy định khác với điều ước quốc tế mà Việt Nam là thành viên về cùng một vấn đề. Nguyên tắc chung là:', o: ['Áp dụng điều ước quốc tế, trừ Hiến pháp', 'Luôn áp dụng luật trong nước', 'Áp dụng văn bản được ban hành sau', 'Không áp dụng văn bản nào'], a: 0, why: 'Điều 58 Luật 64/2025/QH15: có quy định khác nhau thì áp dụng điều ước quốc tế, trừ Hiến pháp.' },
+  { t: 'mc', q: 'Tình huống: Con của chị D sinh ra, sống được 30 giờ thì mất. Theo Điều 30 BLDS 2015, gia đình:', o: ['Phải khai sinh và khai tử cho bé', 'Chỉ phải khai tử, không phải khai sinh', 'Chỉ khai sinh, khai tử nếu cha mẹ yêu cầu', 'Không phải khai sinh và khai tử'], a: 0, why: 'Bé sống từ 24 giờ trở lên mới chết thì thuộc trường hợp bắt buộc khai sinh và khai tử (khoản 3). Chỉ khi sống dưới 24 giờ mới tùy yêu cầu của cha mẹ đẻ.' },
+);
+window.BANK.p3.push(
+  { t: 'tf', q: 'Áp dụng pháp luật là hoạt động điều chỉnh cá biệt đối với một quan hệ pháp luật xác định.', a: true, why: 'Kết quả của áp dụng pháp luật là quyết định cho chủ thể cụ thể trong vụ việc cụ thể, khác với việc ban hành quy tắc chung.' },
+  { t: 'tf', q: 'Chi nhánh của một công ty là pháp nhân độc lập với công ty đó.', a: false, why: 'Điều 84 BLDS 2015: chi nhánh, văn phòng đại diện là đơn vị phụ thuộc của pháp nhân, không phải là pháp nhân.' },
+  { t: 'tf', q: 'Người tự uống rượu say đến mất khả năng điều khiển hành vi rồi phạm tội thì không phải chịu trách nhiệm hình sự.', a: false, why: 'Điều 13 BLHS 2015: người phạm tội trong tình trạng đó do dùng rượu, bia, chất kích thích mạnh vẫn phải chịu trách nhiệm hình sự.' },
+  { t: 'tf', q: 'Người gây hậu quả trong trường hợp không thể thấy trước và không buộc phải thấy trước thì có lỗi vô ý do cẩu thả.', a: false, why: 'Đó là sự kiện bất ngờ (Điều 20 BLHS 2015), không có lỗi. Cẩu thả là phải thấy trước và có thể thấy trước nhưng lại không thấy.' },
+  { t: 'mc', q: 'Điều kiện nào sau đây không bắt buộc để một tổ chức được công nhận là pháp nhân theo BLDS 2015?', o: ['Hoạt động có lợi nhuận hằng năm', 'Có tài sản độc lập và tự chịu trách nhiệm', 'Được thành lập theo quy định của luật', 'Nhân danh mình tham gia quan hệ pháp luật'], a: 0, why: 'Điều 74 BLDS 2015 nêu bốn điều kiện: thành lập hợp pháp, cơ cấu tổ chức, tài sản độc lập, nhân danh mình. Không có điều kiện về lợi nhuận.' },
+  { t: 'mc', q: 'Sau khi làm rõ tình tiết vụ tranh chấp, Thẩm phán tìm điều khoản phù hợp trong Bộ luật Dân sự. Đây là giai đoạn nào của áp dụng pháp luật?', o: ['Lựa chọn quy phạm pháp luật', 'Phân tích tình tiết vụ việc', 'Ra văn bản áp dụng pháp luật', 'Tổ chức thực hiện văn bản'], a: 0, why: 'Bốn giai đoạn lần lượt là: phân tích tình tiết, lựa chọn quy phạm, ra văn bản áp dụng, tổ chức thực hiện.' },
+  { t: 'mc', q: 'Tình huống: Vì ghen tuông, K tạt sơn vào xe của bạn cùng lớp để chiếc xe bị hỏng. “Ghen tuông” là yếu tố nào trong mặt chủ quan?', o: ['Động cơ', 'Mục đích', 'Lỗi', 'Hậu quả'], a: 0, why: 'Động cơ là điều thúc đẩy hành vi. Mục đích là làm hỏng xe; lỗi là cố ý trực tiếp; hậu quả thuộc mặt khách quan.' },
+  { t: 'mc', q: 'Tình huống: Ông S chết, để lại di sản 900 triệu đồng và khoản nợ 1,2 tỉ đồng. Những người thừa kế nhận toàn bộ di sản, không có thỏa thuận nào khác. Họ phải trả nợ thay ông tối đa:', o: ['900 triệu đồng', '1,2 tỉ đồng', '300 triệu đồng', '600 triệu đồng'], a: 0, why: 'Điều 615 BLDS 2015: người hưởng thừa kế thực hiện nghĩa vụ tài sản trong phạm vi di sản. Phần 300 triệu đồng vượt quá di sản thì họ không phải trả.' },
+  { t: 'mc', q: 'Tình huống: E (15 tuổi) vô ý thực hiện một vi phạm hành chính. Theo Luật Xử lý vi phạm hành chính, E:', o: ['Không bị xử phạt vì chỉ bị phạt khi cố ý', 'Bị xử phạt như người đủ 18 tuổi', 'Bị xử phạt bằng một nửa người thành niên', 'Bị truy cứu trách nhiệm hình sự thay thế'], a: 0, why: 'Điểm a khoản 1 Điều 5: người từ đủ 14 đến dưới 16 tuổi chỉ bị xử phạt về vi phạm hành chính do cố ý.' },
+  { t: 'mc', q: 'Tình huống: P (16 tuổi) được tặng một chiếc xe máy, nay muốn tự bán lại cho người khác. Theo BLDS 2015, giao dịch này:', o: ['Cần người đại diện theo pháp luật đồng ý', 'P tự mình thực hiện được vì đã đủ 15 tuổi', 'Phải do người đại diện xác lập thay hoàn toàn', 'Bị cấm cho đến khi P đủ 18 tuổi'], a: 0, why: 'Khoản 4 Điều 21 BLDS 2015: người từ đủ 15 đến chưa đủ 18 tuổi tự giao dịch, trừ bất động sản, động sản phải đăng ký (như xe máy) và một số giao dịch khác thì cần người đại diện đồng ý.' },
+  { t: 'mc', q: 'Tình huống: Sinh viên R quê ở tỉnh khác, thuê trọ gần trường đã bốn tháng nhưng không đăng ký tạm trú. Hành vi của R là:', o: ['Vi phạm hành chính', 'Vi phạm dân sự', 'Vi phạm hình sự', 'Không vi phạm vì là sinh viên'], a: 0, why: 'Ở ngoài đơn vị cấp xã nơi thường trú từ 30 ngày trở lên để học tập thì phải đăng ký tạm trú (Điều 27 Luật Cư trú 2020); không đăng ký là vi phạm quy tắc quản lý nhà nước về cư trú.' },
 );

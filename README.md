@@ -13,8 +13,9 @@ Chạy bằng Node.js, **không cần cài thư viện nào**. Dữ liệu lưu 
 | 🌏 Khoa học Trái Đất & Môi trường | Bài giảng 6 chương của học phần, kèm 39 mô hình 3D | 6 | 41 | 305 |
 | 📕 Kinh tế chính trị Mác – Lênin | Giáo trình Bộ GD&ĐT cho bậc đại học hệ không chuyên lý luận chính trị (NXB Chính trị quốc gia Sự thật, 2021) | 6 | 36 | 301 |
 | 📐 Giải tích 1 | Mục lục giáo trình "Giải tích 1": hàm số một biến, giới hạn và liên tục, đạo hàm và vi phân, tích phân, chuỗi (số, hàm, luỹ thừa, Fourier) | 5 | 31 | 274 |
-| ⚖️ Pháp luật đại cương | Khung giáo trình Pháp luật đại cương cho sinh viên không chuyên luật, cập nhật luật hiện hành (Hiến pháp sửa đổi 2025, BLDS 2015, BLHS 2015 sửa đổi, Bộ luật Lao động 2019…) | 6 | 36 | 300 |
+| ⚖️ Pháp luật đại cương | Khung giáo trình Pháp luật đại cương cho sinh viên không chuyên luật, cập nhật luật hiện hành (Hiến pháp sửa đổi 2025, BLDS 2015, BLHS 2015 sửa đổi, Bộ luật Lao động 2019, Luật Phòng, chống tham nhũng sửa đổi 2025…). Chia theo 5 chương của lớp, có chương Quyền con người và bài tập chia thừa kế | 5 | 51 | 602 |
 | 🧮 Đại số tuyến tính | Mục lục "Bài giảng đại số tuyến tính" (3 chương). Lý thuyết và câu hỏi lấy từ bộ ôn tập tác giả tự soạn, bổ sung bài Hệ Cramer và hệ thuần nhất, công thức hiển thị bằng KaTeX | 3 | 27 | 196 |
+| ⚡ General Physics | Vật lý 2 (điện và từ) dạy bằng tiếng Anh: lý thuyết song ngữ Anh – Việt, bảng thuật ngữ, câu hỏi tự soạn theo chủ đề của bộ bài tập học phần | 9 | 39 | 387 |
 
 Nội dung được tự soạn thành bản tóm tắt theo khung chương trình của từng môn, không chép nguyên văn giáo trình. Hãy đối chiếu với giáo trình và bài giảng trên lớp trước khi thi.
 

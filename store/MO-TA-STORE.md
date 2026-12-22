@@ -6,12 +6,13 @@ Dán vào Partner Center → Submission → Store listings → Tiếng Việt (v
 
 donathitho giúp sinh viên ôn lý thuyết các môn đại cương theo từng bài nhỏ: đọc vài thẻ kiến thức ngắn, làm ngay vài câu hỏi, biết đúng sai và lời giải thích tức thì.
 
-Năm môn có sẵn:
+Sáu môn có sẵn:
 • Khoa học Trái Đất & Môi trường: 6 chương, 41 bài, 305 câu hỏi, 39 mô hình 3D tương tác
 • Kinh tế chính trị Mác – Lênin: 6 chương, 36 bài, 301 câu hỏi
 • Giải tích 1: 5 chương, 31 bài, 274 câu hỏi
-• Pháp luật đại cương: 6 chương, 36 bài, 300 câu hỏi
+• Pháp luật đại cương: 5 chương, 51 bài, 602 câu hỏi, cập nhật luật hiện hành
 • Đại số tuyến tính: 3 chương, 27 bài, 196 câu hỏi, công thức hiển thị bằng LaTeX
+• General Physics (điện và từ): 9 chương, 39 bài, 387 câu hỏi, song ngữ Anh – Việt
 
 Học theo lộ trình: mỗi chương là một chuỗi bài nối tiếp, kết thúc bằng bài kiểm tra. Thẻ lý thuyết có nhiều dạng (khái niệm, sơ đồ các bước, bảng so sánh, công thức, mẹo nhớ). Câu hỏi gồm trắc nghiệm, đúng/sai, điền từ, sắp xếp thứ tự và ghép cặp.
 
@@ -25,11 +26,11 @@ Về việc dùng AI: mã nguồn và bản nháp bài học, câu hỏi của m
 
 ## Có gì mới trong phiên bản này (What's new)
 
-Ứng dụng đổi tên từ donalingo thành donathitho. Thêm trang công bố về việc sử dụng AI trong quá trình làm ứng dụng. Tiến độ học cũ được giữ nguyên.
+Pháp luật đại cương mở rộng lên 51 bài, 602 câu hỏi: thêm chương Quyền con người, chương Phòng, chống tham nhũng, bài khiếu nại và tố cáo, bộ máy nhà nước, đồng phạm và tổng hợp hình phạt, bài tập chia thừa kế; cập nhật các luật có hiệu lực đến năm 2026. Thêm môn General Physics song ngữ Anh – Việt. Tiến độ học cũ được giữ nguyên.
 
 ## Tính năng nổi bật (Product features, mỗi dòng một ô)
 
-1. Lộ trình học theo bài nhỏ cho 5 môn đại cương
+1. Lộ trình học theo bài nhỏ cho 6 môn đại cương
 2. Câu hỏi tương tác có giải thích ngay sau mỗi câu
 3. Ôn tập lặp lại ngắt quãng cho các câu đã làm sai
 4. Đề kiểm tra chấm thang điểm 10, lưu lịch sử

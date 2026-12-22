@@ -1,6 +1,6 @@
 # Về việc sử dụng trí tuệ nhân tạo (AI) trong donathitho
 
-Cập nhật: 20/12/2026 · áp dụng từ phiên bản 1.4.0
+Cập nhật: 22/12/2026 · áp dụng từ phiên bản 1.5.0
 
 donathitho được làm với sự hỗ trợ của công cụ trí tuệ nhân tạo. Trang này nói rõ AI đã được dùng ở đâu, ở đâu không, và ai chịu trách nhiệm về nội dung.
 

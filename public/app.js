@@ -328,7 +328,7 @@ function viewSubjects(root) {
       return `<button type="button" class="pick-card ${s.id === S.settings.subject ? 'is-last' : ''}" data-subject="${s.id}">
         <span class="pick-ico" aria-hidden="true">${ic(s.icon)}</span>
         <span class="pick-body"><b class="pick-name">${esc(s.name)}</b>
-          <span class="muted small">${units.length} chương · ${ls.length} bài · ${qn} câu hỏi${s.models ? ' · mô hình 3D' : ''}</span>
+          <span class="muted small">${new Set(units.map((u) => u.title.replace(/(\d)[A-Z]$/, '$1'))).size} chương · ${ls.length} bài · ${qn} câu hỏi${s.models ? ' · mô hình 3D' : ''}</span>
           <span class="tile-row"><progress class="bar" max="${ls.length}" value="${done}" aria-label="Tiến độ ${esc(s.name)}"></progress><small><b>${done}/${ls.length}</b></small></span>
         </span>
         ${s.id === S.settings.subject ? `<span class="pick-go">${done ? 'Học tiếp' : 'Bắt đầu'}</span>` : `<span class="pick-more">${ic('chevron')}</span>`}

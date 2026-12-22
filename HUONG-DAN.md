@@ -2,7 +2,7 @@
 
 > Sản phẩm thử nghiệm thiết kế và nghiên cứu, phục vụ tiến trình học tập cá nhân.
 
-Bản này giống hệt web học trong thư mục `web` (5 môn học, bài học, ôn tập, kiểm tra, sổ tay, 39 mô hình 3D) nhưng có thêm **đăng nhập**, **đăng ký** và **trang quản trị** để duyệt thành viên. Mỗi tài khoản có tiến độ học riêng.
+Bản này giống hệt web học trong thư mục `web` (6 môn học, bài học, ôn tập, kiểm tra, sổ tay, 39 mô hình 3D) nhưng có thêm **đăng nhập**, **đăng ký** và **trang quản trị** để duyệt thành viên. Mỗi tài khoản có tiến độ học riêng.
 
 ## Các môn học
 
@@ -13,8 +13,9 @@ Khi mở web (hoặc ngay sau khi đăng nhập), màn hình đầu tiên là **
 | Khoa học Trái Đất & Môi trường | 6 file PDF chương và 2 phiếu học tập trong thư mục dự án. Có 39 mô hình 3D | 6 |
 | Kinh tế chính trị Mác – Lênin | Tự soạn theo khung giáo trình của Bộ GD&ĐT dành cho bậc đại học hệ không chuyên lý luận chính trị (NXB Chính trị quốc gia Sự thật, 2021) | 6 |
 | Giải tích 1 | Tự soạn theo mục lục giáo trình "Giải tích 1" (5 chương: hàm số, giới hạn và liên tục, đạo hàm và vi phân, tích phân, chuỗi). Ký hiệu toán hiển thị bằng font toán (Cambria Math có sẵn trên Windows) | 5 |
-| Pháp luật đại cương | Tự soạn theo khung giáo trình Pháp luật đại cương cho sinh viên không chuyên luật, cập nhật luật hiện hành | 6 |
+| Pháp luật đại cương | Tự soạn theo khung giáo trình Pháp luật đại cương cho sinh viên không chuyên luật, cập nhật luật hiện hành | 5 |
 | Đại số tuyến tính | Theo mục lục "Bài giảng đại số tuyến tính" (3 chương). Lý thuyết theo 26 dạng lấy từ bộ ôn tập OnTap_DSTT tự soạn trước đó, thêm bài Hệ Cramer và hệ thuần nhất; 196 câu hỏi, mỗi bài ít nhất 7 câu. Công thức hiển thị bằng KaTeX | 3 |
+| General Physics | Vật lý 2 (điện và từ), song ngữ Anh – Việt, câu hỏi tự soạn theo chủ đề của bộ bài tập học phần | 9 |
 
 Nội dung ba môn Kinh tế chính trị, Giải tích 1 và Pháp luật đại cương được viết lại bằng lời tóm tắt, không chép nguyên văn giáo trình. Nên đối chiếu với giáo trình và bài giảng trên lớp trước khi thi.
 

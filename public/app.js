@@ -23,6 +23,7 @@ const SUBJECTS = [
   { id: 'gt1', name: 'Giải tích 1', icon: 'spline', models: false, hint: "L'Hospital, Taylor, cực trị" },
   { id: 'pldc', name: 'Pháp luật đại cương', icon: 'scale', models: false, hint: 'năng lực hành vi, vi phạm pháp luật' },
   { id: 'dstt', name: 'Đại số tuyến tính', icon: 'grid', models: false, hint: 'định thức, hạng, chéo hoá', tex: true },
+  { id: 'phy', name: 'General Physics', icon: 'zap', models: false, hint: 'Coulomb, Gauss, Faraday', tex: true },
 ];
 const ALL_UNITS = COURSE.units;
 for (const u of ALL_UNITS) u.subject ||= 'tdmt';

@@ -299,3 +299,11 @@ Thư mục `web-tai-khoan` là bản chính, đang phát triển tiếp: bản w
 - Ngân hàng đề: thêm vào cuối `BANK.p1/p2/p3` (dùng `push`, không chèn giữa để giữ mã câu cũ) 27 câu Đúng/Sai có giải thích, 17 câu trắc nghiệm và 7 câu tình huống tự soạn. PLĐC từ 300 lên 353 câu.
 - `index.html`: `pldc-1-3.js?v=2`.
 - Đã thử trên máy chủ nháp (cổng 8099, dữ liệu nháp): trang chọn môn đếm đúng 353 câu, bảng 4 cột hiển thị ở màn rộng và 375 px, không lỗi console.
+
+### Đợt 24: môn General Physics (Vật lý 2, điện và từ), chưa phát hành
+- Môn `phy` (icon `zap`, `tex: true`), 9 chương `ph1`–`ph9` trong `content/gp-1-3.js`, `gp-4-6.js`, `gp-7-9.js`: điện trường, định luật Gauss, điện thế, tụ điện và điện môi, dòng điện và điện trở, mạch một chiều, từ trường và lực từ, cảm ứng điện từ, độ tự cảm và mạch LC. 39 bài, 281 câu luyện tập, 106 câu ngân hàng đề (387 câu).
+- Chủ đề theo bộ bài tập trắc nghiệm "General Physics 2" của học phần (tệp PDF của người dùng, không đưa vào kho). Mọi câu hỏi tự soạn với lời và số liệu mới; đáp án số đã tính lại bằng node.
+- Ngôn ngữ: tiếng Anh là chính (môn dạy bằng tiếng Anh). Thẻ lý thuyết `html` song ngữ: phần tiếng Anh, sau đó đoạn giải thích tiếng Việt `<p class="vi">` (kiểu mới trong `styles.css`); tiêu đề dạng "English · Tiếng Việt"; mỗi chương có bảng thuật ngữ Term / Tiếng Việt / Meaning; phần `why` của câu hỏi có lời giải tiếng Anh rồi ghi chú tiếng Việt.
+- Quy ước thoát ký tự: `q`, `o`, `why`, bảng, `formula`, `grid`, `flow` được `esc()` nên viết `<` thô; chỉ trong thẻ `html` và `tip` mới viết `&lt;`.
+- `index.html`: thêm 3 tệp nội dung, `app.js?v=24`, `styles.css?v=26`. `SU-DUNG-AI.md` đã thêm môn này.
+- Đã thử trên máy chủ nháp: trang chọn môn hiện "9 chương · 39 bài · 387 câu hỏi", công thức KaTeX và đoạn tiếng Việt hiển thị đúng, trả lời một câu đúng có phản hồi, không lỗi console.

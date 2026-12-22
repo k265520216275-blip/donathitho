@@ -569,6 +569,8 @@ dialog:modal { overscroll-behavior: contain; }
 .rich table { border-collapse: collapse; margin: 8px 0 12px; width: 100%; }
 .rich th, .rich td { border: 2px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }
 .rich { overflow-x: auto; }
+/* General Physics: đoạn giải thích tiếng Việt dưới phần lý thuyết tiếng Anh */
+.rich .vi { color: var(--muted); border-left: 3px solid var(--line); padding: 2px 0 2px 12px; margin-top: 12px; }
 .katex { font-size: 1.08em; }
 .katex-display { overflow-x: auto; overflow-y: hidden; padding: 4px 0; margin: 8px 0; }
 .choice .katex, .token .katex { font-size: 1em; }

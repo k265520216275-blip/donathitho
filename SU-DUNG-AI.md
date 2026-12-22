@@ -17,7 +17,7 @@ Công cụ đã dùng: **Claude** của Anthropic, trong lúc phát triển (kh�
 | Phần | Vai trò của AI | Vai trò của người làm |
 |---|---|---|
 | Mã nguồn (giao diện, máy chủ, phần mềm Windows, bản Android, mô hình 3D) | Viết phần lớn mã theo yêu cầu | Đặt yêu cầu, chạy thử, kiểm tra và quyết định phát hành |
-| Bài học và câu hỏi **Kinh tế chính trị Mác – Lênin, Giải tích 1, Pháp luật đại cương, Đại số tuyến tính** | Soạn bản nháp theo khung giáo trình của học phần | Chọn khung nội dung, đọc lại, sửa và tiếp tục đối chiếu với giáo trình |
+| Bài học và câu hỏi **Kinh tế chính trị Mác – Lênin, Giải tích 1, Pháp luật đại cương, Đại số tuyến tính**; **General Physics** (lý thuyết song ngữ Anh – Việt, câu hỏi tự soạn theo chủ đề của bộ bài tập học phần) | Soạn bản nháp theo khung giáo trình của học phần | Chọn khung nội dung, đọc lại, sửa và tiếp tục đối chiếu với giáo trình |
 | Bài học và câu hỏi **Khoa học Trái Đất và Môi trường** | Hỗ trợ tóm tắt, chia thẻ và diễn đạt lại | Soạn lại từ bài giảng của học phần, đối chiếu với tài liệu gốc |
 | Văn bản hướng dẫn, mô tả sản phẩm | Hỗ trợ viết và rà câu chữ | Duyệt nội dung cuối cùng |
 

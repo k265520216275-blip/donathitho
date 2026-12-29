@@ -23,11 +23,11 @@ Sổ tay gom toàn bộ lý thuyết theo chương, có tìm kiếm. Mô hình 3
 
 Chạy hoàn toàn trên máy, không cần tài khoản, không quảng cáo, không thu thập dữ liệu. Tiến độ lưu trong thư mục bạn chọn. Có giao diện sáng và tối.
 
-Về việc dùng AI: mã nguồn và bản nháp bài học, câu hỏi của một số môn được soạn với sự hỗ trợ của công cụ AI (Claude của Anthropic), sau đó tác giả đọc lại, sửa và đối chiếu giáo trình. Ứng dụng không chứa và không chạy AI, không tạo nội dung mới khi bạn học, không gửi dữ liệu ra ngoài. Nội dung dùng để tự ôn tập và có thể còn sai sót; hãy đối chiếu với giáo trình và bài giảng của giảng viên. Chi tiết: https://github.com/k265520216275-blip/donathitho/blob/main/SU-DUNG-AI.md
+Về việc dùng AI: mã nguồn và bản nháp bài học, câu hỏi của một số môn được soạn với sự hỗ trợ của công cụ AI (Claude của Anthropic), sau đó tác giả đọc lại, sửa và đối chiếu giáo trình. Ứng dụng không chứa và không chạy AI, không dùng AI để tạo nội dung khi bạn học, không gửi dữ liệu ra ngoài. Nội dung dùng để tự ôn tập và có thể còn sai sót; hãy đối chiếu với giáo trình và bài giảng của giảng viên. Chi tiết: https://github.com/k265520216275-blip/donathitho/blob/main/SU-DUNG-AI.md
 
 ## Có gì mới trong phiên bản này (What's new)
 
-Thêm môn Chủ nghĩa xã hội khoa học: 7 chương, 56 bài, 560 câu hỏi. Thêm bốn phong cách giao diện (Tối giản, Tông màu, Pastel, Cà phê), có sáng và tối, dùng tốt trên cả máy tính và điện thoại. Pháp luật đại cương mở rộng lên 51 bài, 602 câu hỏi: thêm chương Quyền con người, chương Phòng, chống tham nhũng, bài khiếu nại và tố cáo, bộ máy nhà nước, đồng phạm và tổng hợp hình phạt, bài tập chia thừa kế; cập nhật các luật có hiệu lực đến năm 2026. Thêm môn General Physics song ngữ Anh – Việt. Tiến độ học cũ được giữ nguyên.
+Câu hỏi sau phần lý thuyết bao quát rộng hơn: hỏi từ chính bảng, sơ đồ vừa đọc, câu ngân hàng đề cùng chủ đề và câu nhắc lại bài trước; học lại bài sẽ gặp câu khác. Thêm môn Chủ nghĩa xã hội khoa học: 7 chương, 56 bài, 560 câu hỏi. Thêm bốn phong cách giao diện (Tối giản, Tông màu, Pastel, Cà phê), có sáng và tối, dùng tốt trên cả máy tính và điện thoại. Pháp luật đại cương mở rộng lên 51 bài, 602 câu hỏi: thêm chương Quyền con người, chương Phòng, chống tham nhũng, bài khiếu nại và tố cáo, bộ máy nhà nước, đồng phạm và tổng hợp hình phạt, bài tập chia thừa kế; cập nhật các luật có hiệu lực đến năm 2026. Thêm môn General Physics song ngữ Anh – Việt. Tiến độ học cũ được giữ nguyên.
 
 ## Tính năng nổi bật (Product features, mỗi dòng một ô)
 

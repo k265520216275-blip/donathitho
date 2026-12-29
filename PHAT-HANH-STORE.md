@@ -50,3 +50,7 @@ Gói chưa ký không cài được khi có tệp `.exe`. Cách thử:
 6. Sau khi bản mới lên Store, có thể xoá tên `donalingo` khỏi danh sách tên đã giữ chỗ.
 
 Đã làm (20/12/2026): bản nộp 1 (1.3.0, tên donalingo) đã lên Store từ 17/12. Giữ chỗ tên `donathitho`, tạo bản nộp 2 với gói `donathitho-1.4.0-store.appx` (v1.4.0.0), đổi tên trang Store sang donathitho, thay mô tả (thêm đoạn về việc dùng AI) và mục "Có gì mới", rồi gửi duyệt. Gói 165 MB phải tải lên bằng tay vì công cụ tải tệp của trình duyệt tự động chỉ nhận dưới 10 MB.
+
+## Bản nộp 3 (1.7.0)
+
+Đã làm (29/12/2026): bản nộp 2 (1.4.0) đã lên Store. Tạo bản nộp 3 với gói `donathitho-1.7.0-store.appx`, cập nhật mô tả, mô tả ngắn, tính năng đầu tiên (7 môn) và mục "Có gì mới", rồi gửi duyệt; tự xuất bản khi duyệt xong. Lưu gói mới thì Partner Center tự bỏ gói phiên bản thấp hơn. Khi thêm môn, nhớ sửa số môn ở cả ba chỗ: mô tả, mô tả ngắn, tính năng.

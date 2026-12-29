@@ -94,7 +94,7 @@ Trong **Cài đặt** có tên tài khoản, nút **Đổi mật khẩu** và **
 
 | Mục | Nội dung |
 |---|---|
-| 🏠 **Học** | 6 chương → 41 bài nhỏ. Mỗi bài gồm các thẻ lý thuyết (khái niệm, sơ đồ, bảng so sánh, mẹo nhớ) rồi 4–7 câu luyện tập. Câu sai sẽ quay lại cuối bài. Nút 🏆 cuối mỗi chương là bài kiểm tra chương. |
+| 🏠 **Học** | 6 chương → 41 bài nhỏ. Mỗi bài gồm các thẻ lý thuyết (khái niệm, sơ đồ, bảng so sánh, mẹo nhớ) rồi khoảng 7–14 câu luyện tập: câu của bài, câu hỏi từ chính bảng và sơ đồ vừa đọc, câu ngân hàng đề cùng chủ đề và vài câu nhắc lại bài trước. Học lại bài sẽ gặp câu khác. Câu sai sẽ quay lại cuối bài. Nút 🏆 cuối mỗi chương là bài kiểm tra chương. |
 | 🔁 **Ôn tập** | Luyện các câu từng làm sai theo lịch lặp lại ngắt quãng (1 → 3 → 7 → 14 → 30 ngày); ôn nhanh theo chương; lật thẻ mẹo nhớ; danh sách câu hay sai nhất. |
 | 📝 **Kiểm tra** | Ngân hàng ~250 câu trắc nghiệm. Đề nhanh 15 câu, đề tổng hợp 40 câu, hoặc tự chọn chương, số câu và thời gian. Chấm thang 10, thống kê theo chương, xem lại đáp án kèm giải thích, lưu lịch sử. |
 | 📒 **Sổ tay** | Toàn bộ lý thuyết theo chương, có ô tìm kiếm và chế độ "chỉ hiện mẹo nhớ". |

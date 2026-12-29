@@ -35,9 +35,13 @@ for (const m of window.MODELS3D?.list || []) for (const lid of m.lessons) {
 }
 const ALL_LESSONS = [];
 const QUESTIONS = new Map();
+const congThucMon = (mon) => ALL_UNITS.filter((u) => u.subject === mon).flatMap((u) => u.lessons.flatMap((l) => l.cards.filter((c) => c.t === 'formula')));
 for (const u of ALL_UNITS) {
   u.lessons.forEach((l, li) => {
-    l.unit = u; l.index = li;
+    l.unit = u; l.index = li; l.bank = [];
+    /* câu sinh từ thẻ lý thuyết (cau-hoi.js): chỉ dùng khi học bài và ôn câu sai, không vào đề kiểm tra */
+    l.sinh = window.sinhCauHoi?.(l, u.subject, congThucMon(u.subject)) || [];
+    for (const q of l.sinh) QUESTIONS.set(q.id, { ...q, sinh: true, unit: u.id, lessonId: l.id, src: l.title });
     ALL_LESSONS.push(l);
     l.quiz.forEach((q, i) => {
       const id = `${l.id}-q${i}`;
@@ -47,6 +51,7 @@ for (const u of ALL_UNITS) {
   (window.BANK?.[u.id] || []).forEach((q, i) => {
     const id = `bank-${u.id}-${i}`;
     QUESTIONS.set(id, { t: 'mc', ...q, id, unit: u.id, src: 'Ngân hàng đề ' + u.title });
+    u.lessons[window.BANK_BAI?.[u.id]?.[i]]?.bank.push(id);
   });
 }
 const unitById = (id) => ALL_UNITS.find((u) => u.id === id);
@@ -66,7 +71,7 @@ const examInSubject = (e) => (e.units || []).every((u) => (unitById(u)?.subject 
 const subjectExams = () => S.exams.filter(examInSubject);
 const doneCount = () => LESSONS.filter((l) => S.lessons[l.id]?.done).length;
 const isChoice = (q) => q.t === 'mc' || q.t === 'tf' || q.t === 'fill';
-const questionsOf = (unitIds, filter = () => true) => [...QUESTIONS.values()].filter((q) => unitIds.includes(q.unit) && filter(q));
+const questionsOf = (unitIds, filter = () => true) => [...QUESTIONS.values()].filter((q) => !q.sinh && unitIds.includes(q.unit) && filter(q));
 
 /* ---------- Trạng thái & lưu trữ ---------- */
 const DEFAULT_STATE = () => ({
@@ -325,7 +330,7 @@ function viewSubjects(root) {
       const units = ALL_UNITS.filter((u) => u.subject === s.id);
       const ls = units.flatMap((u) => u.lessons);
       const done = ls.filter((l) => S.lessons[l.id]?.done).length;
-      const qn = [...QUESTIONS.values()].filter((q) => units.some((u) => u.id === q.unit)).length;
+      const qn = [...QUESTIONS.values()].filter((q) => !q.sinh && units.some((u) => u.id === q.unit)).length;
       return `<button type="button" class="pick-card ${s.id === S.settings.subject ? 'is-last' : ''}" data-subject="${s.id}">
         <span class="pick-ico" aria-hidden="true">${ic(s.icon)}</span>
         <span class="pick-body"><b class="pick-name">${esc(s.name)}</b>
@@ -570,9 +575,26 @@ function stageShell({ progressMax, progressVal, counter = '', extra = '' }) {
 }
 
 /* ===== Phiên học bài / luyện tập (kiểu bước từng thẻ) ===== */
+/* Bộ câu sau phần lý thuyết: mọi câu soạn sẵn của bài, thêm câu hỏi từ các thẻ, câu ngân hàng đề cùng chủ đề
+   và cuối cùng là vài câu nhắc lại bài đã học. Ưu tiên câu ít gặp nên mỗi lần học lại sẽ ra câu khác. */
+const THEM = { the: 4, bank: 2, nhac: 2, tong: 14 };
+const daGap = (id) => { const st = S.qstats[id]; return st ? st.r + st.w : 0; };
+const itGap = (ids) => shuffle(ids).sort((a, b) => daGap(a) - daGap(b));
+function soanCauHoi(l) {
+  const chinh = l.quiz.map((_, i) => `${l.id}-q${i}`);
+  const theoThe = new Map();
+  for (const q of l.sinh) theoThe.set(q.the, [...(theoThe.get(q.the) || []), q.id]);
+  const the = shuffle([...theoThe.values()]).sort((a, b) => a.reduce((n, x) => n + daGap(x), 0) - b.reduce((n, x) => n + daGap(x), 0))
+    .slice(0, THEM.the).map((ids) => itGap(ids)[0]);
+  const bank = itGap(l.bank).slice(0, the.length < 2 ? THEM.bank + 2 : THEM.bank);
+  const truoc = LESSONS.slice(0, LESSONS.indexOf(l)).filter((x) => S.lessons[x.id]?.done).flatMap((x) => x.quiz.map((_, i) => `${x.id}-q${i}`));
+  const yeu = (id) => { const st = S.qstats[id]; return st ? st.w * 2 - st.box : 0; };
+  const nhac = shuffle(truoc).sort((a, b) => yeu(b) - yeu(a)).slice(0, 12);
+  return [...shuffle([...chinh, ...[...the, ...bank].slice(0, Math.max(3, THEM.tong - THEM.nhac - chinh.length))]), ...shuffle(nhac).slice(0, THEM.nhac)];
+}
 function startLesson(id) {
   const l = lessonById(id);
-  const qs = shuffle(l.quiz.map((_, i) => `${l.id}-q${i}`));
+  const qs = soanCauHoi(l);
   const steps = [...l.cards.map((c) => ({ type: 'card', card: c })), ...qs.map((q) => ({ type: 'q', id: q }))];
   runSession({ kind: 'lesson', lesson: l, title: l.title, steps });
 }
@@ -611,6 +633,7 @@ function renderStep() {
   const q = QUESTIONS.get(step.id);
   const btn = el(`<button type="button" class="btn btn-primary" id="nextBtn" disabled>Kiểm tra</button>`);
   const qa = buildQuestion(q, () => { btn.disabled = !qa.ready; });
+  if (s.kind === 'lesson' && q.lessonId && q.lessonId !== s.lesson.id) inner.append(el(`<p class="q-src">Nhắc lại bài trước: ${esc(q.src)}</p>`));
   if (s.kind !== 'lesson') inner.append(el(`<p class="q-src">${esc(unitById(q.unit).title)} · ${esc(q.src)}</p>`));
   inner.append(qa.el);
   footInner.append(el('<span></span>'), btn);

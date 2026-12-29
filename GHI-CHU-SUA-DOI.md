@@ -100,6 +100,7 @@ Thư mục `web-tai-khoan` là bản chính, đang phát triển tiếp: bản w
 - Không đưa `data/`, tài liệu gốc (PDF, docx) hay `ho-so-signpath.md` lên Git. Không nới lỏng `isLocalDirect`: đó là chỗ chặn người lạ chiếm quyền quản trị qua Internet.
 
 ### Nhiều môn
+- Thêm hoặc sửa bài, thêm câu ngân hàng: chạy lại `node scripts/gan-ngan-hang.js` để cập nhật `content/gan-bai.js`. Thẻ `flow` chỉ liệt kê ý ngang hàng (không có thứ tự) thì thêm tiêu đề vào `KHONG_THU_TU` trong `cau-hoi.js`.
 - Thêm môn: tệp `content/<môn>-*.js` đẩy chương vào `COURSE.units` với `subject`, mã chương và mã bài không trùng môn khác; câu hỏi thêm vào `BANK[mã chương]` bằng `(window.BANK ||= {})`; thêm vào `SUBJECTS`; thêm `<script>` vào `index.html` sau `bank.js` (vì `bank.js` gán lại `window.BANK`) và trước `app.js`.
 - Hàm nào hiển thị theo môn phải dùng `UNITS`/`LESSONS`; tra cứu theo mã dùng `unitById`/`lessonById` (tìm trong mọi môn).
 - Giữ dòng chủ quyền ở trang đăng nhập và thanh menu.
@@ -325,3 +326,11 @@ Thư mục `web-tai-khoan` là bản chính, đang phát triển tiếp: bản w
 - `styles.css`: hộp thoại cuộn được khi cao hơn màn hình; điện thoại nằm ngang thì thanh bên cuộn được (trước đó mục Cài đặt bị cắt).
 - Sửa giao diện từ nay phải xem đủ 6 phong cách, sáng và tối.
 - Đã thử: toàn bộ thẻ và câu của môn mới ở 1440 px và 375 px không tràn ngang; độ tương phản chữ của bốn phong cách đạt 4,5:1 (chữ lớn 3:1) ở mọi trang, sáng và tối; học trọn bài, làm đề, trang đăng nhập, điện thoại nằm ngang 812 × 375.
+
+### Đợt 27: câu hỏi sau phần lý thuyết phủ rộng hơn (chưa phát hành)
+- Trước đây mỗi bài chỉ hỏi 4–11 câu cố định; 864 câu ngân hàng đề và phần lớn bảng, sơ đồ không bao giờ được hỏi trong bài. Nay `soanCauHoi()` trong `app.js` ghép bốn nguồn: mọi câu soạn sẵn của bài; tối đa 4 câu sinh từ thẻ; 2 câu ngân hàng cùng chủ đề (4 nếu bài ít thẻ hỏi được); 2 câu nhắc lại bài đã học, đặt cuối và có nhãn "Nhắc lại bài trước". Thường 7–14 câu. Ưu tiên câu ít gặp nên học lại sẽ ra câu khác; câu nhắc lại ưu tiên câu từng sai.
+- `public/cau-hoi.js`: sinh câu bằng quy tắc cố định (không dùng AI) từ thẻ `table`, `grid`, `flow`, `formula`; 3.484 câu cho 6 môn. Mã câu theo tiêu đề thẻ: đổi tiêu đề thẻ thì mất lịch sử ôn của câu sinh từ thẻ đó. Bảng hỏi ra câu gượng thì thêm vào `BO_BANG` hoặc `BO_THE`.
+- Câu sinh có `sinh: true`: được ôn lại khi sai, nhưng không vào đề kiểm tra, ôn nhanh và số câu hiển thị (vẫn 2.625 câu).
+- `scripts/gan-ngan-hang.js` gắn câu ngân hàng vào bài (TF-IDF): 476/864 câu, phần không rõ để -1. Tự kiểm bằng câu soạn sẵn: trong số được gắn, 994 đúng, 25 sai.
+- Đại số tuyến tính chưa có câu sinh và không có ngân hàng đề (thẻ đều là `html`): chỉ thêm câu nhắc lại bài trước.
+- Đã thử: mở mọi câu sinh ở 1440 px và 375 px, không tràn ngang, không lỗi công thức; học trọn một bài; đề kiểm tra không lẫn câu sinh.

@@ -6,7 +6,7 @@ donathitho được làm với sự hỗ trợ của công cụ trí tuệ nhân
 
 ## Ứng dụng không chạy AI
 
-- donathitho **không chứa và không chạy mô hình AI nào**: không có trợ lý trò chuyện, không tạo câu hỏi hay câu trả lời mới trong lúc bạn học. Mọi bài học và câu hỏi đã được soạn sẵn và đóng gói cùng ứng dụng.
+- donathitho **không chứa và không chạy mô hình AI nào**: không có trợ lý trò chuyện, không dùng AI để tạo câu hỏi hay câu trả lời trong lúc bạn học. Bài học và câu hỏi đã được soạn sẵn và đóng gói cùng ứng dụng; một số câu luyện tập sau phần lý thuyết được ghép bằng quy tắc cố định từ các bảng, sơ đồ, công thức có sẵn trong bài.
 - Ứng dụng **không gửi dữ liệu của bạn cho dịch vụ AI nào**. Tiến độ và tên người học chỉ lưu trên máy của bạn (xem [Chính sách quyền riêng tư](CHINH-SACH-RIENG-TU.md)).
 - Ứng dụng không dùng hình ảnh, giọng nói hay video do AI tạo ra để mô phỏng người thật hoặc sự kiện thật.
 

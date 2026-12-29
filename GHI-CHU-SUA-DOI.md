@@ -12,6 +12,7 @@ Thư mục `web-tai-khoan` là bản chính, đang phát triển tiếp: bản w
 | `server.js` | Máy chủ Node thuần: API, tài khoản, chế độ một người (`DONALINGO_SINGLE=1`), phục vụ `public/` |
 | `public/index.html`, `app.js`, `styles.css` | Trang học: điều hướng `#hash`, mọi màn hình nằm trong `app.js` |
 | `public/theme-bento.css`, `theme.js` | Phong cách Bento (mặc định), chỉ ghi đè `styles.css`; tắt được trong Cài đặt → Phong cách |
+| `public/theme-bo-them.css` | Bốn phong cách thêm (Tối giản, Tông màu, Pastel, Cà phê), luôn nạp, chỉ có tác dụng khi `html[data-kit]` hoặc `html[data-style]` khớp |
 | `public/content/*.js` | Nội dung bài học và ngân hàng câu hỏi từng môn |
 | `public/models3d/` | 39 mô hình 3D (three.js) của môn Khoa học Trái Đất |
 | `desktop/main.js`, `preload.js` | Bản phần mềm: khởi động máy chủ trong Electron, nơi lưu tiến độ, tự cập nhật |
@@ -315,3 +316,12 @@ Thư mục `web-tai-khoan` là bản chính, đang phát triển tiếp: bản w
 - Chỗ bài giảng khác luật đang có hiệu lực thì theo luật: Luật 86/2025 (bỏ tử hình 8 tội), Luật 136/2025 (khiếu nại, từ 1/7/2026), Luật 132/2025 (kê khai tài sản 150 triệu, 1 tỷ, từ 1/7/2026), Luật Cán bộ, công chức 80/2025, Luật Viên chức 129/2025, Luật Tư pháp người chưa thành niên (từ 1/1/2026), Luật 88/2025 (xử lý vi phạm hành chính), Nghị quyết 203/2025.
 - **Cần sửa sau 01/3/2027**: Bộ luật Hình sự mới (36/2026/QH16) thay BLHS 2015: soát `p3`, `p6`, `p8`; Luật 52/2026/QH16 sửa Bộ luật Lao động (13 ngày nghỉ lễ): sửa `p6l5` và câu về ngày 24/11 trong `BANK.p6`.
 - Đã thử: mở lần lượt 361 thẻ và 602 câu ở 1280 px và 375 px, không tràn ngang; học trọn một bài, làm đề, sổ tay, sáng/tối, hai phong cách, không lỗi console. Đáp số bài tính (thừa kế, tổng hợp hình phạt, tiền lương) đã tính lại.
+
+### Đợt 26: môn Chủ nghĩa xã hội khoa học, bốn phong cách giao diện (v1.6.0)
+- Môn `cnxh` (icon `flag`), 7 chương `x1`–`x7` trong `content/cnxh-1.js` … `cnxh-7.js`: 56 bài, 373 thẻ, 560 câu (357 câu luyện tập, 203 câu ngân hàng đề). Theo khung bài giảng và 400 câu trắc nghiệm của học phần (không đưa vào kho); viết lại bằng lời mình, bỏ tên trường, tên giảng viên, mã môn.
+- Bộ câu gốc không kèm đáp án: đáp án suy từ bài giảng. 26 câu có thể hiểu nhiều cách, câu viết lại đã bỏ phương án gây nhập nhằng. Câu ngân hàng chỉ thêm vào cuối.
+- Bốn phong cách trong `theme-bo-them.css`: `toigian` (shadcn/ui, MIT), `tongmau` (Material Web, Apache-2.0; bảng màu sinh lại từ màu gốc `#0b6e63`), `pastel` (Catppuccin, MIT), `caphe` (daisyUI, MIT). Chỉ dùng giá trị thiết kế, không chép mã thành phần. Toàn văn giấy phép ở `public/vendor/giay-phep-giao-dien/`, ghi công ở `THIRD-PARTY-NOTICES.md`: phải giữ cả hai khi phát hành.
+- `theme.js`: danh sách `KITS`; giá trị lạ trong `donalingo-style` quay về Bento. Thêm phong cách mới: thêm vào `KITS`, ô chọn trong `index.html`, khối CSS trong `theme-bo-them.css`.
+- `styles.css`: hộp thoại cuộn được khi cao hơn màn hình; điện thoại nằm ngang thì thanh bên cuộn được (trước đó mục Cài đặt bị cắt).
+- Sửa giao diện từ nay phải xem đủ 6 phong cách, sáng và tối.
+- Đã thử: toàn bộ thẻ và câu của môn mới ở 1440 px và 375 px không tràn ngang; độ tương phản chữ của bốn phong cách đạt 4,5:1 (chữ lớn 3:1) ở mọi trang, sáng và tối; học trọn bài, làm đề, trang đăng nhập, điện thoại nằm ngang 812 × 375.

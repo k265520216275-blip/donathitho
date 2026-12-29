@@ -16,6 +16,7 @@ Chạy bằng Node.js, **không cần cài thư viện nào**. Dữ liệu lưu 
 | ⚖️ Pháp luật đại cương | Khung giáo trình Pháp luật đại cương cho sinh viên không chuyên luật, cập nhật luật hiện hành (Hiến pháp sửa đổi 2025, BLDS 2015, BLHS 2015 sửa đổi, Bộ luật Lao động 2019, Luật Phòng, chống tham nhũng sửa đổi 2025…). Chia theo 5 chương của lớp, có chương Quyền con người và bài tập chia thừa kế | 5 | 51 | 602 |
 | 🧮 Đại số tuyến tính | Mục lục "Bài giảng đại số tuyến tính" (3 chương). Lý thuyết và câu hỏi lấy từ bộ ôn tập tác giả tự soạn, bổ sung bài Hệ Cramer và hệ thuần nhất, công thức hiển thị bằng KaTeX | 3 | 27 | 196 |
 | ⚡ General Physics | Vật lý 2 (điện và từ) dạy bằng tiếng Anh: lý thuyết song ngữ Anh – Việt, bảng thuật ngữ, câu hỏi tự soạn theo chủ đề của bộ bài tập học phần | 9 | 39 | 387 |
+| 🚩 Chủ nghĩa xã hội khoa học | Tự soạn theo khung bài giảng và chủ đề câu hỏi của học phần, viết lại bằng lời tóm tắt | 7 | 56 | 560 |
 
 Nội dung được tự soạn thành bản tóm tắt theo khung chương trình của từng môn, không chép nguyên văn giáo trình. Hãy đối chiếu với giáo trình và bài giảng trên lớp trước khi thi.
 
@@ -76,7 +77,7 @@ Phần mềm donathitho chạy ngay trên máy cá nhân trong một cửa sổ 
 - Lần mở đầu, donathitho hỏi tên để chào bạn; đổi tên trong **Cài đặt → Tên của bạn**. Tên lưu cùng thư mục với tiến độ.
 - Tiến độ học mặc định lưu ở `%APPDATA%\donalingo\data` (Windows), `~/Library/Application Support/donalingo/data` (macOS), `~/.config/donalingo/data` (Linux); tên thư mục giữ như trước khi đổi tên ứng dụng để không mất tiến độ. **Đổi được trong Cài đặt → Nơi lưu tiến độ** (ví dụ sang ổ D, USB hoặc thư mục OneDrive): phần mềm chép tiến độ sang thư mục mới, giữ bản cũ để an toàn, rồi khởi động lại. Gỡ phần mềm hay cập nhật đều không xoá tiến độ.
 - **Cập nhật:** mỗi lần mở, phần mềm kiểm tra trang Releases. Bản cài đặt Windows và Linux tự tải bản mới trong nền rồi hỏi khởi động lại (hoặc tự cài khi đóng phần mềm). Bản portable và macOS chỉ báo có bản mới và mở trang tải về. Tiến độ học không mất khi cập nhật.
-- **Cài đặt → Phong cách**: chọn **Bento** (mặc định) hoặc **Donathitho gốc**.
+- **Cài đặt → Phong cách**: chọn **Bento** (mặc định), **Donathitho gốc**, **Tối giản**, **Tông màu**, **Pastel** hoặc **Cà phê**.
 
 **Tự đóng gói từ mã nguồn** (cần Node.js 20 trở lên):
 
@@ -89,6 +90,10 @@ npm run dist:win    # tạo bộ cài và bản portable cho Windows trong thư 
 Trên macOS dùng `npm run dist:mac`, trên Linux dùng `npm run dist:linux`. **Phát hành bản cập nhật:** sửa `"version"` trong `package.json` (ví dụ `1.2.0`), commit, rồi đẩy thẻ cùng số: `git tag v1.2.0 && git push origin main v1.2.0`. GitHub Actions tự đóng gói cả ba hệ điều hành, đăng lên Releases, và phần mềm trên máy người dùng nhận bản mới ở lần mở tiếp theo.
 
 Không cần phần mềm mà chỉ muốn bản web một người trên máy: `npm run start:ca-nhan` rồi mở <http://localhost:8081>.
+
+## Bốn phong cách thêm
+
+Tối giản (theo shadcn/ui), Tông màu (theo Material 3), Pastel (bảng màu Catppuccin) và Cà phê (theo daisyUI) nằm chung trong `public/theme-bo-them.css`. Cả bốn có chế độ sáng và tối, bố cục rộng hơn trên máy tính và thanh điều hướng riêng cho điện thoại. Giấy phép: `THIRD-PARTY-NOTICES.md`.
 
 ## Giao diện Bento
 
@@ -191,6 +196,7 @@ Thư viện và tài nguyên của bên khác (Lucide, KaTeX, three.js, ScreenBe
 ## Nguồn nội dung
 
 - **Khoa học Trái Đất và Môi trường:** soạn lại từ slide bài giảng 6 chương và 2 phiếu hoạt động học tập của giảng viên học phần. Phần lớn được viết lại thành thẻ ngắn, nhưng một số định nghĩa và số liệu giữ gần nguyên văn bài giảng. Bản quyền tài liệu gốc thuộc tác giả bài giảng.
+- **Chủ nghĩa xã hội khoa học:** tự soạn theo khung bài giảng của học phần, không chép nguyên văn. Vài câu trong bài giảng có thể hiểu nhiều cách, nên hỏi lại giảng viên khi ôn thi.
 - **Kinh tế chính trị Mác – Lênin:** tự soạn theo giáo trình của Bộ GD&ĐT (2021, hệ không chuyên).
 - **Đại số tuyến tính, Giải tích 1:** soạn theo mục lục bài giảng và giáo trình của học phần.
 - **Pháp luật đại cương:** tự soạn theo khung giáo trình, cập nhật văn bản luật hiện hành.

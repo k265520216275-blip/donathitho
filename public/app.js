@@ -20,6 +20,7 @@ const el = (html) => { const t = document.createElement('template'); t.innerHTML
 const SUBJECTS = [
   { id: 'tdmt', name: 'Khoa học Trái Đất & Môi trường', icon: 'earth', models: true, hint: 'ozon, Kepler, BOD' },
   { id: 'ktct', name: 'Kinh tế chính trị Mác – Lênin', icon: 'coins', models: false, hint: 'giá trị thặng dư, độc quyền' },
+  { id: 'cnxh', name: 'Chủ nghĩa xã hội khoa học', icon: 'flag', models: false, hint: 'sứ mệnh lịch sử, dân chủ, tôn giáo' },
   { id: 'gt1', name: 'Giải tích 1', icon: 'spline', models: false, hint: "L'Hospital, Taylor, cực trị" },
   { id: 'pldc', name: 'Pháp luật đại cương', icon: 'scale', models: false, hint: 'năng lực hành vi, vi phạm pháp luật' },
   { id: 'dstt', name: 'Đại số tuyến tính', icon: 'grid', models: false, hint: 'định thức, hạng, chéo hoá', tex: true },

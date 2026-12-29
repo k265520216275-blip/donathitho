@@ -40,7 +40,7 @@ const MIME = {
   '.webmanifest': 'application/manifest+json',
 };
 // Trang và tệp mở được khi chưa đăng nhập
-const PUBLIC_FILES = new Set(['/login.html', '/login.js', '/styles.css', '/theme-bento.css', '/theme.js', '/healthz']);
+const PUBLIC_FILES = new Set(['/login.html', '/login.js', '/styles.css', '/theme-bento.css', '/theme-bo-them.css', '/theme.js', '/healthz']);
 
 /* ---------- Lưu trữ JSON (ghi nguyên tử: tệp tạm → đổi tên) ---------- */
 const readJson = (file, fallback) => { try { return JSON.parse(fs.readFileSync(file, 'utf8')); } catch { return fallback; } };

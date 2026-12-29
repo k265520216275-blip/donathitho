@@ -594,3 +594,18 @@ dialog:modal { overscroll-behavior: contain; }
 .name-row input:focus { outline: none; border-color: var(--blue); }
 .hello { margin: 0 0 8px; font-size: 1.05rem; color: var(--muted); }
 .hello b { color: var(--text); }
+
+/* Cài đặt: chọn phong cách, mỗi lựa chọn có ô màu xem trước */
+.seg-ui { grid-template-columns: 1fr 1fr; gap: 4px 12px; }
+.ui-opt { min-height: 48px; min-width: 0; }
+.ui-opt span { display: grid; line-height: 1.25; min-width: 0; }
+.ui-opt small { color: var(--muted); font-size: .78rem; font-weight: 400; }
+.ui-sw { flex: none; width: 28px; height: 28px; border-radius: 8px; border: 1px solid rgb(128 128 128 / .45); background: linear-gradient(90deg, var(--b) 50%, var(--c) 50%) bottom / 100% 45% no-repeat var(--a); }
+@media (max-width: 400px) { .seg-ui { grid-template-columns: 1fr; } }
+dialog { max-height: 92dvh; overflow: auto; }
+
+/* Điện thoại nằm ngang: màn hình thấp nên thanh bên cuộn được và gọn lại, để không mất mục cuối */
+@media (min-width: 641px) and (max-height: 480px) {
+  .sidenav { overflow-y: auto; scrollbar-width: none; padding-block: 8px; }
+  .sidenav > * { flex-shrink: 0; }
+}
